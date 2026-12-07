@@ -1,0 +1,36 @@
+name: Add an opportunity
+description: Suggest a free or funded opportunity for students
+title: "Add: "
+labels: ["add"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Official link
+      description: The organizer's own page, not a repost.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options: [Hackathon or CTF, Fellowship or funded program, Internship, Summer school, Conference, Free course, Remote job, Other]
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Application deadline
+      placeholder: "2027-01-31, or rolling"
+  - type: textarea
+    id: who
+    attributes:
+      label: Who can apply
+      description: Countries, level of study, age. Write "anyone" if there are no limits.
+  - type: checkboxes
+    id: free
+    attributes:
+      label: Cost
+      options:
+        - label: It is free to apply and to take part (no fee, ticket or tuition).
+          required: true

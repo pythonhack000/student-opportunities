@@ -1,0 +1,40 @@
+name: Update list
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", "tests/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SUPABASE_URL: https://zrfysbconahvqxlonauo.supabase.co
+      # Publishable key: safe to share. It can only call public_catalogue(); every table is locked by row-level security.
+      SUPABASE_KEY: sb_publishable_8-pfHVM_m-JWGmpxG0KSKg_yKxyRsJA
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s tests
+      - run: python scripts/build.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md deadlines.ics data/opportunities.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "chore: update list $(date -u +%Y-%m-%d)"
+          git push
