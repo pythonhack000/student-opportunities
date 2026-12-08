@@ -1,118 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "Learn AR with SPECS",
-    "org": "Devpost",
-    "url": "https://learn-specs.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-07T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 2500,
-    "themes": [
-      "AR/VR",
-      "Design",
-      "Machine Learning/AI"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Minimalist Hack",
-    "org": "GlushkovCompany",
-    "url": "https://minimum-hack.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-07T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Gaming",
-      "Mobile"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "SLAY HACKS",
-    "org": "cite & slayy",
-    "url": "https://slayy-hacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-07T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 4500,
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended",
-      "Machine Learning/AI"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Zero-G Hacks",
-    "org": "Zero-G CAD",
-    "url": "https://zero-g-hacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-07T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 120,
-    "themes": [
-      "Beginner Friendly",
-      "Design",
-      "Open Ended"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Zyrelyx Global AI Hackathon",
-    "org": "Zyrelyx",
-    "url": "https://zyrelyx-global-ai-hackathon.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-07T05:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 15000,
-    "themes": [
-      "AI",
-      "Agents",
-      "SaaS"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Deck the Pixels",
-    "org": "Google",
-    "url": "https://deckthepixels.devpost.com",
-    "mode": "online",
-    "location_country": "Online",
-    "apply_deadline": "2026-12-07T21:00:00+00:00",
-    "funding": null,
-    "prize_usd": 8000,
-    "themes": [
-      "Design",
-      "Machine Learning/AI",
-      "Low/No Code"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Dev Winter of Creativity",
-    "org": "Hackspire AI",
-    "url": "https://devwoc.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-08T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "promptwaves",
     "org": null,
     "url": "https://promptwaves.devfolio.co",
@@ -182,6 +70,21 @@
     "prize_usd": 50,
     "themes": [
       "Beginner Friendly"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Thunder Code Season 01",
+    "org": null,
+    "url": "https://thunder-code-season.devfolio.co",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-09T18:30:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI",
+      "Design"
     ]
   },
   {
@@ -433,6 +336,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "AI Sprouts Winter Hackathon",
+    "org": "AI Sprouts",
+    "url": "https://ai-sprouts-winter-hackathon.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-13T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 100,
+    "themes": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "InnovateHER Hackathon: Girls Who Code",
     "org": "Girls Who Code",
     "url": "https://hackathon-girls-who-code.devpost.com",
@@ -489,22 +408,6 @@
   },
   {
     "kind": "hackathon",
-    "title": "QNX Global Hackathon",
-    "org": "QNX",
-    "url": "https://qnx.devpost.com",
-    "mode": "online",
-    "location_country": "Online",
-    "apply_deadline": "2026-12-15T19:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 10000,
-    "themes": [
-      "Embedded",
-      "IoT",
-      "Devpost"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Meltdown Hacks",
     "org": "Markham Hackers",
     "url": "https://meltdown-hacks.devpost.com",
@@ -550,6 +453,23 @@
       "Beginner Friendly",
       "Education",
       "Social Good"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Youth 4 Safe Migration Hackathon",
+    "org": "IOM Tajikistan, American Space Dushanbe",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUrpjSaopnkjc3-i_xj3691WGQtywf-4ZIpq2Rv9OK1lxLcQ/viewform",
+    "mode": "hybrid",
+    "location_country": "Tajikistan",
+    "apply_deadline": "2026-12-17T09:00:00+00:00",
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "migration",
+      "anti-fraud",
+      "chatbot",
+      "social impact"
     ]
   },
   {
@@ -806,22 +726,6 @@
     "themes": [
       "Beginner Friendly",
       "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Codegeist 2026",
-    "org": "Atlassian",
-    "url": "https://codegeist2026.devpost.com",
-    "mode": "online",
-    "location_country": "Online",
-    "apply_deadline": "2026-12-22T20:00:00+00:00",
-    "funding": null,
-    "prize_usd": 15000,
-    "themes": [
-      "Machine Learning/AI",
-      "Enterprise",
-      "Productivity"
     ]
   },
   {
@@ -1098,6 +1002,20 @@
   },
   {
     "kind": "hackathon",
+    "title": "CSAI RESEARCH | WINTER 26",
+    "org": "Cal Poly San Luis Obispo",
+    "url": "https://csai-research-winter-26.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-31T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 1000,
+    "themes": [
+      "Machine Learning/AI"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Global Open source competition (Elite Coders Winter of Code)",
     "org": "elite coders",
     "url": "https://ecwoc.devpost.com",
@@ -1227,6 +1145,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "Codeathon '27",
+    "org": "SECE",
+    "url": "https://codeathon-27.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-06T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Blockchain",
+      "Cybersecurity",
+      "Machine Learning/AI"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "CodeTheCure Winter Hackathon",
     "org": "CodeTheCure",
     "url": "https://codethecure-winter-hackathon.devpost.com",
@@ -1288,6 +1222,22 @@
       "CTF",
       "Security",
       "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "AI in Finance: Investing & Financial Decisions",
+    "org": "Open Health AI Collective",
+    "url": "https://ai-in-finance-investing.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-10T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Fintech",
+      "Machine Learning/AI"
     ]
   },
   {
@@ -1356,20 +1306,16 @@
     ]
   },
   {
-    "kind": "hackathon",
-    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-    "org": "Cloud9 / JetBrains",
-    "url": "https://cloud9.devpost.com",
+    "kind": "other",
+    "title": "Cloud9 x JetBrains Sky's The Limit Hackathon 2026",
+    "org": "Devpost",
+    "url": "https://devpost.com/submit-to/31571-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
     "mode": "online",
-    "location_country": "Online",
+    "location_country": "US",
     "apply_deadline": "2027-01-12T19:00:00+00:00",
-    "funding": null,
-    "prize_usd": 6000,
-    "themes": [
-      "Databases",
-      "Gaming",
-      "Machine Learning/AI"
-    ]
+    "funding": "free",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "hackathon",
@@ -1595,22 +1541,6 @@
       "Beginner Friendly",
       "Education",
       "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Twilio Voice AI Hackathon",
-    "org": "Twilio",
-    "url": "https://twilio.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2027-01-26T01:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 30000,
-    "themes": [
-      "AI",
-      "Voice",
-      "Agents"
     ]
   },
   {
@@ -2504,11 +2434,11 @@
   },
   {
     "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
+    "title": "Global UGRAD",
+    "org": "World Learning",
+    "url": "https://globalugrad.smapply.us",
+    "mode": "onsite",
+    "location_country": "US",
     "apply_deadline": null,
     "funding": "fully_funded",
     "prize_usd": null,
@@ -2518,18 +2448,13 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
-    "url": "https://summerofcode.withgoogle.com",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
     "mode": "online",
-    "location_country": null,
+    "location_country": "Remote",
     "apply_deadline": null,
     "funding": "fully_funded",
     "prize_usd": null,
-    "themes": [
-      "Summer",
-      "Remote",
-      "Open source",
-      "Stipend"
-    ]
+    "themes": null
   },
   {
     "kind": "job",
@@ -2752,23 +2677,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Linux",
-      "Python",
-      "Junior"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -2783,20 +2691,20 @@
     ]
   },
   {
-    "kind": "internship",
-    "title": "KAUST Visiting Student Research Program (VSRP)",
-    "org": "KAUST",
-    "url": "https://vsrp.kaust.edu.sa",
-    "mode": "onsite",
-    "location_country": "SA",
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+    "mode": "online",
+    "location_country": "GB",
     "apply_deadline": null,
-    "funding": "fully_funded",
+    "funding": "free",
     "prize_usd": null,
     "themes": [
-      "Summer",
-      "Research",
-      "AI",
-      "Travel"
+      "Remote",
+      "Linux",
+      "Python",
+      "Junior"
     ]
   },
   {
@@ -2814,6 +2722,23 @@
       "Research",
       "Travel",
       "Fully funded"
+    ]
+  },
+  {
+    "kind": "internship",
+    "title": "KAUST Visiting Student Research Program (VSRP)",
+    "org": "KAUST",
+    "url": "https://vsrp.kaust.edu.sa",
+    "mode": "onsite",
+    "location_country": "SA",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Summer",
+      "Research",
+      "AI",
+      "Travel"
     ]
   },
   {
@@ -2837,23 +2762,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
     "mode": "online",
     "location_country": null,
@@ -2865,6 +2773,23 @@
       "Cryptography",
       "Remote",
       "Linux"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Linux",
+      "Remote"
     ]
   },
   {
@@ -2949,23 +2874,6 @@
       "Full-stack",
       "Node",
       "Remote"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "MLH Fellowship",
-    "org": "Major League Hacking",
-    "url": "https://fellowship.mlh.com",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Summer",
-      "Remote",
-      "Open source",
-      "Stipend"
     ]
   },
   {
@@ -3333,6 +3241,18 @@
     ]
   },
   {
+    "kind": "other",
+    "title": "Reddit's Game of the Day Hackathon",
+    "org": "Devpost",
+    "url": "https://devpost.com/hackathons",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": null
+  },
+  {
     "kind": "job",
     "title": "Remote AI Security Engineer, LLM Vulnerabilities (contract)",
     "org": "RustLabs",
@@ -3552,22 +3472,6 @@
     "kind": "fellowship",
     "title": "Stipendium Hungaricum 2027/2028",
     "org": "Tempus Public Foundation",
-    "url": "https://stipendiumhungaricum.hu/apply_timeline",
-    "mode": "onsite",
-    "location_country": "HU",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Scholarship",
-      "Hungary",
-      "Study abroad"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Stipendium Hungaricum 2027/2028",
-    "org": "Tempus Public Foundation",
     "url": "https://stipendiumhungaricum.hu/apply",
     "mode": "onsite",
     "location_country": "HU",
@@ -3579,6 +3483,22 @@
       "Travel",
       "Hungary",
       "EU"
+    ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Stipendium Hungaricum 2027/2028",
+    "org": "Tempus Public Foundation",
+    "url": "https://stipendiumhungaricum.hu/apply_timeline",
+    "mode": "onsite",
+    "location_country": "HU",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Scholarship",
+      "Hungary",
+      "Study abroad"
     ]
   },
   {
@@ -3679,23 +3599,6 @@
       "Trading",
       "Quant",
       "Competition"
-    ]
-  },
-  {
-    "kind": "internship",
-    "title": "Yandex Frontend Internship",
-    "org": "Yandex",
-    "url": "https://yandex.ru/yaintern/frontend",
-    "mode": "onsite",
-    "location_country": "RU",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Frontend",
-      "Paid",
-      "Russia",
-      "Big tech"
     ]
   },
   {
