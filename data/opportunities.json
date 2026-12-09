@@ -1,79 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "promptwaves",
-    "org": null,
-    "url": "https://promptwaves.devfolio.co",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-08T18:29:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": []
-  },
-  {
-    "kind": "hackathon",
-    "title": "Reddit's Game of the Day Hackathon",
-    "org": "Reddit",
-    "url": "https://redditgameofday2026.devpost.com",
-    "mode": "online",
-    "location_country": "Online",
-    "apply_deadline": "2026-12-09T02:00:00+00:00",
-    "funding": null,
-    "prize_usd": 15000,
-    "themes": [
-      "Beginner Friendly",
-      "Gaming"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Build Your First AI App",
-    "org": "Yasir Insights",
-    "url": "https://build-your-first-ai-app.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-09T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Education",
-      "Machine Learning/AI",
-      "Web"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "SafeSpace Hacks - Judges Needed",
-    "org": "SafeSpace",
-    "url": "https://safespace-hacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-09T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 280,
-    "themes": [
-      "Beginner Friendly",
-      "Cybersecurity",
-      "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "TechArenaX Vibe Coding Challenge — Season 01",
-    "org": "TecharenaX",
-    "url": "https://techarenax-vcc-s01.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-09T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 50,
-    "themes": [
-      "Beginner Friendly"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Thunder Code Season 01",
     "org": null,
     "url": "https://thunder-code-season.devfolio.co",
@@ -423,6 +350,22 @@
     ]
   },
   {
+    "kind": "hackathon",
+    "title": "UGREEN Hackathon 2026 on AI NAS",
+    "org": "UGREEN",
+    "url": "https://ugreenhackathon.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-16T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 46000,
+    "themes": [
+      "Lifehacks",
+      "Machine Learning/AI",
+      "Productivity"
+    ]
+  },
+  {
     "kind": "internship",
     "title": "ETH Student Summer Research Fellowship 2027",
     "org": "ETH Zurich, Department of Computer Science",
@@ -699,6 +642,23 @@
   },
   {
     "kind": "hackathon",
+    "title": "Audit Comp | Polyester",
+    "org": "Immunefi",
+    "url": "https://immunefi.com/audit-competition/audit-comp-polyester/information",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-20T23:00:00+00:00",
+    "funding": "free",
+    "prize_usd": 25000,
+    "themes": [
+      "Security",
+      "Trading",
+      "Smart contracts",
+      "Audit"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Arbiter Hacks V1",
     "org": "Arbiter ",
     "url": "https://arbiter-hacks-v1.devpost.com",
@@ -726,6 +686,22 @@
     "themes": [
       "Beginner Friendly",
       "Social Good"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "Codegeist 2026 (Scope Trail)",
+    "org": "Atlassian / Devpost",
+    "url": "https://codegeist2026.devpost.com",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": "2026-12-22T20:00:00+00:00",
+    "funding": "free",
+    "prize_usd": 120000,
+    "themes": [
+      "Machine Learning/AI",
+      "Enterprise",
+      "Productivity"
     ]
   },
   {
@@ -937,6 +913,23 @@
     ]
   },
   {
+    "kind": "course",
+    "title": "BlueDot Technical AI Safety course",
+    "org": "BlueDot Impact",
+    "url": "https://bluedot.org",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-27T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "AI",
+      "AI safety",
+      "Online",
+      "Free"
+    ]
+  },
+  {
     "kind": "hackathon",
     "title": "UrbanForge: Engineering Tomorrow's Cities",
     "org": "GlobalInnovationLeague",
@@ -950,6 +943,22 @@
       "AR/VR",
       "Design",
       "Education"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "ConstructEd 2026",
+    "org": "LeapOn",
+    "url": "https://constructed-2026.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-29T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 500,
+    "themes": [
+      "Education",
+      "Machine Learning/AI",
+      "Open Ended"
     ]
   },
   {
@@ -1114,17 +1123,18 @@
   {
     "kind": "hackathon",
     "title": "Google - Agent Harness on Physical-Engineering's Last Exam",
-    "org": "Kaggle / Google",
+    "org": "Google / Kaggle",
     "url": "https://kaggle.com/competitions/physical-engineerings-last-exam",
     "mode": "online",
     "location_country": "US",
-    "apply_deadline": "2027-01-05T23:59:59+00:00",
+    "apply_deadline": "2027-01-05T23:59:00+00:00",
     "funding": "free",
     "prize_usd": 400000,
     "themes": [
+      "AI",
+      "Agents",
       "Kaggle",
-      "AI agents",
-      "Hackathon"
+      "Python"
     ]
   },
   {
@@ -1165,14 +1175,15 @@
     "org": "CodeTheCure",
     "url": "https://codethecure-winter-hackathon.devpost.com",
     "mode": "online",
-    "location_country": null,
+    "location_country": "US",
     "apply_deadline": "2027-01-06T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 358620,
+    "funding": "free",
+    "prize_usd": 0,
     "themes": [
-      "Education",
       "Health",
-      "Social Good"
+      "AI",
+      "Students",
+      "Non-cash prizes"
     ]
   },
   {
@@ -1273,22 +1284,6 @@
     ]
   },
   {
-    "kind": "hackathon",
-    "title": "Open Agentic Web Challenge",
-    "org": "Cognizant",
-    "url": "https://cognizant-agenticweb.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2027-01-11T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 10000,
-    "themes": [
-      "Machine Learning/AI",
-      "Web",
-      "Social Good"
-    ]
-  },
-  {
     "kind": "fellowship",
     "title": "Global UGRAD 2027-2028 (Tajikistan)",
     "org": "U.S. Department of State / U.S. Embassy Dushanbe",
@@ -1307,8 +1302,8 @@
   },
   {
     "kind": "other",
-    "title": "Cloud9 x JetBrains Sky's The Limit Hackathon 2026",
-    "org": "Devpost",
+    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+    "org": "Cloud9 / JetBrains / Devpost",
     "url": "https://devpost.com/submit-to/31571-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
     "mode": "online",
     "location_country": "US",
@@ -1384,7 +1379,7 @@
   {
     "kind": "fellowship",
     "title": "Stipendium Hungaricum 2027/28",
-    "org": "Tempus Public Foundation",
+    "org": "Hungarian Government",
     "url": "https://stipendiumhungaricum.hu",
     "mode": "onsite",
     "location_country": "HU",
@@ -1394,7 +1389,7 @@
     "themes": [
       "Scholarship",
       "Europe",
-      "Fully funded"
+      "Study abroad"
     ]
   },
   {
@@ -1480,7 +1475,7 @@
   {
     "kind": "hackathon",
     "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
-    "org": "Kaggle / Google",
+    "org": "Google Quantum AI / Kaggle",
     "url": "https://kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
     "mode": "online",
     "location_country": "US",
@@ -1488,9 +1483,10 @@
     "funding": "free",
     "prize_usd": 150000,
     "themes": [
-      "Kaggle",
       "Quantum",
-      "Optimization"
+      "Algorithms",
+      "Kaggle",
+      "Python"
     ]
   },
   {
@@ -1525,6 +1521,22 @@
       "Research",
       "Switzerland",
       "Travel"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Innovation AI",
+    "org": "Butt Networks",
+    "url": "https://innovation-ai.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-22T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Mobile",
+      "Web"
     ]
   },
   {
@@ -1570,9 +1582,9 @@
     "funding": "free",
     "prize_usd": 50000,
     "themes": [
-      "Kaggle",
+      "Algorithms",
       "Optimization",
-      "Algorithms"
+      "Kaggle"
     ]
   },
   {
@@ -1588,7 +1600,7 @@
     "themes": [
       "Conference",
       "Open source",
-      "Free"
+      "Europe"
     ]
   },
   {
@@ -1703,6 +1715,23 @@
     ]
   },
   {
+    "kind": "conference",
+    "title": "Heidelberg Laureate Forum 2027",
+    "org": "Heidelberg Laureate Forum Foundation",
+    "url": "https://heidelberg-laureate-forum.org",
+    "mode": "onsite",
+    "location_country": "DE",
+    "apply_deadline": "2027-02-11T22:59:00+00:00",
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Conference",
+      "Travel grant",
+      "AI",
+      "Germany"
+    ]
+  },
+  {
     "kind": "hackathon",
     "title": "AGENTRA 2K26",
     "org": "Innovation Hacks",
@@ -1737,17 +1766,18 @@
   {
     "kind": "hackathon",
     "title": "AI for Human Impact",
-    "org": "AI for Human Impact",
+    "org": "NNEA (Stanford-affiliated student team)",
     "url": "https://aiforhumanimpact.devpost.com",
     "mode": "online",
     "location_country": "US",
-    "apply_deadline": "2027-02-13T05:00:00+00:00",
+    "apply_deadline": "2027-02-13T07:59:00+00:00",
     "funding": "free",
     "prize_usd": 10200,
     "themes": [
-      "Online",
       "AI",
-      "Social impact"
+      "Health",
+      "Education",
+      "Accessibility"
     ]
   },
   {
@@ -1796,6 +1826,22 @@
       "Conference",
       "Travel grant",
       "Python"
+    ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Türkiye Bursları 2027",
+    "org": "YTB (Türkiye Scholarships)",
+    "url": "https://turkiyeburslari.gov.tr",
+    "mode": "onsite",
+    "location_country": "TR",
+    "apply_deadline": "2027-02-20T20:59:00+00:00",
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Scholarship",
+      "Study abroad",
+      "Turkey"
     ]
   },
   {
@@ -1877,7 +1923,7 @@
   {
     "kind": "hackathon",
     "title": "Generalist Gaming Agent",
-    "org": "Kaggle",
+    "org": "GARC / Kaggle",
     "url": "https://kaggle.com/competitions/generalist-gaming-agent",
     "mode": "online",
     "location_country": "US",
@@ -1885,9 +1931,10 @@
     "funding": "free",
     "prize_usd": 50000,
     "themes": [
-      "Kaggle",
-      "AI agents",
-      "Research"
+      "AI",
+      "Agents",
+      "Games",
+      "Kaggle"
     ]
   },
   {
@@ -1920,6 +1967,23 @@
       "Beginner Friendly",
       "Open Ended",
       "Productivity"
+    ]
+  },
+  {
+    "kind": "course",
+    "title": "Neuromatch Academy 2027: Deep Learning",
+    "org": "Neuromatch",
+    "url": "https://neuromatch.io/courses",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-03-17T18:59:00+00:00",
+    "funding": "partial",
+    "prize_usd": null,
+    "themes": [
+      "Machine Learning",
+      "Online",
+      "Summer",
+      "Course"
     ]
   },
   {
@@ -2019,6 +2083,23 @@
     ]
   },
   {
+    "kind": "internship",
+    "title": "Summer@EPFL 2028 Research Fellowship",
+    "org": "EPFL",
+    "url": "https://summer.epfl.ch",
+    "mode": "onsite",
+    "location_country": "CH",
+    "apply_deadline": "2027-11-29T11:59:00+00:00",
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Research",
+      "Summer",
+      "Switzerland",
+      "Internship"
+    ]
+  },
+  {
     "kind": "hackathon",
     "title": "Brewing Codes 4.0",
     "org": "HARD MODE",
@@ -2085,6 +2166,41 @@
   },
   {
     "kind": "job",
+    "title": "AI Security Engineer (contract)",
+    "org": "TECHFUND",
+    "url": "https://himalayas.app/companies/techfund/jobs/ai-security-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
+      "AI",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "AI Training Specialist - Python Developer",
+    "org": "Rise Data Labs",
+    "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-developer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Python",
+      "AI",
+      "Freelance",
+      "Winter",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
     "title": "AI Training Specialist - Python/TypeScript Engineer",
     "org": "Rise Data Labs",
     "url": "https://himalayas.app/companies/rise-data-labs/jobs/ai-training-specialist-python-typescript-engineer",
@@ -2098,6 +2214,23 @@
       "Freelance",
       "Python",
       "AI"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Application Security Engineer",
+    "org": "Bjak",
+    "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
+      "Fintech",
+      "Remote"
     ]
   },
   {
@@ -2119,6 +2252,39 @@
   },
   {
     "kind": "job",
+    "title": "AppSec Engineer",
+    "org": "BairesDev",
+    "url": "https://remotive.com/remote/jobs/software-development/appsec-engineer-6586911",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "summer_school",
+    "title": "ARENA (Alignment Research Engineer Accelerator)",
+    "org": "ARENA / LISA",
+    "url": "https://arena.education",
+    "mode": "onsite",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "AI",
+      "Machine Learning",
+      "London",
+      "Fully funded"
+    ]
+  },
+  {
+    "kind": "job",
     "title": "Associate Linux Support Engineer",
     "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6448444",
@@ -2132,6 +2298,24 @@
       "Linux",
       "Support",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Backend Developer (NestJS)",
+    "org": "Hivex",
+    "url": "https://himalayas.app/companies/hivex/jobs/backend-developer-nestjs-8881375120",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Remote"
     ]
   },
   {
@@ -2180,6 +2364,7 @@
     "prize_usd": null,
     "themes": [
       "Security",
+      "Trading",
       "Crypto",
       "Smart contracts",
       "Remote"
@@ -2197,9 +2382,9 @@
     "prize_usd": null,
     "themes": [
       "Trading",
+      "Quant",
       "Python",
-      "Internship",
-      "Quant"
+      "Internship"
     ]
   },
   {
@@ -2215,7 +2400,8 @@
     "themes": [
       "Trading",
       "Quant",
-      "Internship"
+      "Machine Learning",
+      "C++"
     ]
   },
   {
@@ -2235,6 +2421,23 @@
     ]
   },
   {
+    "kind": "internship",
+    "title": "CIS Max Planck Research Internship",
+    "org": "Max Planck Institutes (Informatics, Software Systems, Security and Privacy)",
+    "url": "https://cis.mpg.de/internships",
+    "mode": "onsite",
+    "location_country": "DE",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Research",
+      "Security",
+      "Germany",
+      "Internship"
+    ]
+  },
+  {
     "kind": "summer_school",
     "title": "CISPA Summer School 2027",
     "org": "CISPA Helmholtz Center",
@@ -2248,6 +2451,23 @@
       "Security",
       "Summer",
       "Germany"
+    ]
+  },
+  {
+    "kind": "internship",
+    "title": "Cybersecurity Engineer Summer Internship",
+    "org": "Jane Street",
+    "url": "https://janestreet.com/join-jane-street/position/8810604002",
+    "mode": "onsite",
+    "location_country": "HK",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Summer",
+      "Trading",
+      "Internship"
     ]
   },
   {
@@ -2270,7 +2490,7 @@
   {
     "kind": "job",
     "title": "DevSecOps Engineer",
-    "org": "BJAK",
+    "org": "Bjak",
     "url": "https://himalayas.app/companies/bjak/jobs/devsecops-engineer-6522852231",
     "mode": "online",
     "location_country": null,
@@ -2303,19 +2523,18 @@
   },
   {
     "kind": "summer_school",
-    "title": "EEML 2027 Summer School",
+    "title": "EEML 2027 Eastern European Machine Learning Summer School",
     "org": "EEML",
     "url": "https://eeml.eu",
     "mode": "onsite",
-    "location_country": null,
+    "location_country": "RO",
     "apply_deadline": null,
-    "funding": "partial",
+    "funding": "free",
     "prize_usd": null,
     "themes": [
-      "AI",
-      "ML",
-      "Summer",
-      "Travel grant"
+      "Machine Learning",
+      "Summer school",
+      "Romania"
     ]
   },
   {
@@ -2417,6 +2636,22 @@
   },
   {
     "kind": "job",
+    "title": "Full-Stack Developer (contract)",
+    "org": "Fluence International",
+    "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Full-stack",
+      "Contract",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
     "title": "Full-Stack Developer WW-PT",
     "org": "Arc (client)",
     "url": "https://arc.dev/remote-jobs/details/full-stack-developer-ww-pt-pwxt4tdjcn",
@@ -2435,7 +2670,7 @@
   {
     "kind": "fellowship",
     "title": "Global UGRAD",
-    "org": "World Learning",
+    "org": "World Learning / US State Dept",
     "url": "https://globalugrad.smapply.us",
     "mode": "onsite",
     "location_country": "US",
@@ -2455,6 +2690,23 @@
     "funding": "fully_funded",
     "prize_usd": null,
     "themes": null
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
+    "url": "https://summerofcode.withgoogle.com",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Open source",
+      "Summer",
+      "Remote",
+      "Stipend"
+    ]
   },
   {
     "kind": "job",
@@ -2490,8 +2742,8 @@
     ]
   },
   {
-    "kind": "other",
-    "title": "Hacker101 + HackerOne bug bounty",
+    "kind": "course",
+    "title": "Hacker101",
     "org": "HackerOne",
     "url": "https://hacker101.com",
     "mode": "online",
@@ -2501,9 +2753,9 @@
     "prize_usd": null,
     "themes": [
       "Security",
-      "Bug bounty",
       "CTF",
-      "Web"
+      "Bug bounty",
+      "Free"
     ]
   },
   {
@@ -2524,7 +2776,39 @@
     ]
   },
   {
-    "kind": "hackathon",
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
+    ]
+  },
+  {
+    "kind": "course",
+    "title": "HTB Academy (free tier and student plan)",
+    "org": "Hack The Box",
+    "url": "https://academy.hackthebox.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Pentest",
+      "Course"
+    ]
+  },
+  {
+    "kind": "other",
     "title": "IMC Prosperity 2027",
     "org": "IMC Trading",
     "url": "https://prosperity.imc.com",
@@ -2536,7 +2820,8 @@
     "themes": [
       "Trading",
       "Quant",
-      "Python"
+      "Python",
+      "Competition"
     ]
   },
   {
@@ -2618,7 +2903,7 @@
     "prize_usd": null,
     "themes": [
       "Full-stack",
-      "Node",
+      "Junior",
       "Mobile",
       "Remote"
     ]
@@ -2637,6 +2922,24 @@
       "Remote",
       "Linux",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Machine Learning Engineer",
+    "org": "HFT Architecture",
+    "url": "https://hftarchitecture.com/careers/junior-machine-learning-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Quant",
+      "Python",
+      "Remote",
+      "Machine Learning"
     ]
   },
   {
@@ -2667,10 +2970,10 @@
     "funding": "free",
     "prize_usd": null,
     "themes": [
-      "Remote",
-      "Junior",
+      "Full-stack",
       "AI",
-      "Contract"
+      "Remote",
+      "Junior"
     ]
   },
   {
@@ -2709,7 +3012,7 @@
   },
   {
     "kind": "internship",
-    "title": "KAUST Visiting Student Research Program (VSRP)",
+    "title": "KAUST Visiting Student Research Program",
     "org": "KAUST",
     "url": "https://admissions.kaust.edu.sa/study/internships",
     "mode": "onsite",
@@ -2718,10 +3021,10 @@
     "funding": "fully_funded",
     "prize_usd": null,
     "themes": [
-      "Summer",
       "Research",
-      "Travel",
-      "Fully funded"
+      "AI",
+      "Summer",
+      "Internship"
     ]
   },
   {
@@ -2762,23 +3065,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Remote",
-      "Linux"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
     "mode": "online",
     "location_country": null,
@@ -2794,6 +3080,23 @@
   },
   {
     "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Remote",
+      "Linux"
+    ]
+  },
+  {
+    "kind": "job",
     "title": "Liquidity Operations Analyst",
     "org": "Orderly Network",
     "url": "https://himalayas.app/companies/orderly-network/jobs/liquidity-operations-analyst-8773127057",
@@ -2805,8 +3108,8 @@
     "themes": [
       "Trading",
       "Crypto",
-      "Remote",
-      "DeFi"
+      "DeFi",
+      "Remote"
     ]
   },
   {
@@ -2824,6 +3127,23 @@
       "ML",
       "Python",
       "Remote"
+    ]
+  },
+  {
+    "kind": "internship",
+    "title": "Machine Learning Engineer Summer Internship (London)",
+    "org": "Jane Street",
+    "url": "https://janestreet.com/join-jane-street/position/8648474002",
+    "mode": "onsite",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Machine Learning",
+      "Summer",
+      "Internship"
     ]
   },
   {
@@ -2878,6 +3198,23 @@
   },
   {
     "kind": "fellowship",
+    "title": "MLH Fellowship",
+    "org": "Major League Hacking",
+    "url": "https://fellowship.mlh.com",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Open source",
+      "Remote",
+      "Stipend",
+      "Web3"
+    ]
+  },
+  {
+    "kind": "fellowship",
     "title": "MLH Fellowship Software Engineering, Spring 2027",
     "org": "Major League Hacking",
     "url": "https://fellowship.mlh.com/programs/software-engineering",
@@ -2903,23 +3240,6 @@
       "Conference",
       "Korea",
       "Travel grant"
-    ]
-  },
-  {
-    "kind": "summer_school",
-    "title": "Neuromatch Academy 2027 (Deep Learning / NeuroAI)",
-    "org": "Neuromatch",
-    "url": "https://neuromatch.io/courses",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "partial",
-    "prize_usd": null,
-    "themes": [
-      "AI",
-      "ML",
-      "Summer",
-      "Remote"
     ]
   },
   {
@@ -2954,6 +3274,22 @@
       "React Native",
       "AI",
       "Remote"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "Numerai Tournament",
+    "org": "Numerai",
+    "url": "https://numer.ai",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Quant",
+      "Machine Learning"
     ]
   },
   {
@@ -3042,25 +3378,9 @@
     ]
   },
   {
-    "kind": "fellowship",
-    "title": "Outreachy May 2027 internships",
-    "org": "Outreachy",
-    "url": "https://outreachy.org/apply",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Open source",
-      "Remote",
-      "Paid"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Outreachy May 2027 internships",
-    "org": "Outreachy",
+    "kind": "internship",
+    "title": "Outreachy May 2027 internship",
+    "org": "Outreachy / Software Freedom Conservancy",
     "url": "https://outreachy.org",
     "mode": "online",
     "location_country": "US",
@@ -3068,9 +3388,9 @@
     "funding": "fully_funded",
     "prize_usd": null,
     "themes": [
+      "Open source",
       "Summer",
       "Remote",
-      "Open source",
       "Stipend"
     ]
   },
@@ -3224,6 +3544,23 @@
     ]
   },
   {
+    "kind": "internship",
+    "title": "Quantitative Trader Summer Internship (London)",
+    "org": "Jane Street",
+    "url": "https://janestreet.com/join-jane-street/position/8474407002",
+    "mode": "onsite",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Quant",
+      "Summer",
+      "Internship"
+    ]
+  },
+  {
     "kind": "job",
     "title": "React Native Developer",
     "org": "Hivex",
@@ -3234,10 +3571,10 @@
     "funding": "free",
     "prize_usd": null,
     "themes": [
-      "Remote",
       "React Native",
       "Mobile",
-      "TypeScript"
+      "TypeScript",
+      "Remote"
     ]
   },
   {
@@ -3280,10 +3617,29 @@
     "funding": "free",
     "prize_usd": null,
     "themes": [
-      "Remote",
-      "Python",
       "Backend",
-      "AI"
+      "Python",
+      "Django",
+      "AI",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Remote FullStack Engineer - React + Django - AI Systems",
+    "org": "Spotter Labs",
+    "url": "https://himalayas.app/companies/spotter-labs/jobs/remote-fullstack-engineer-react-django-ai-systems-5341916289",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Full-stack",
+      "React",
+      "Python",
+      "AI",
+      "Remote"
     ]
   },
   {
@@ -3316,6 +3672,23 @@
       "Python",
       "Supabase",
       "Open source"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Security Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/security-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Linux",
+      "Python",
+      "Remote"
     ]
   },
   {
@@ -3438,6 +3811,40 @@
   },
   {
     "kind": "internship",
+    "title": "Software Engineer Summer Internship (Hong Kong)",
+    "org": "Jane Street",
+    "url": "https://janestreet.com/join-jane-street/position/8617298002",
+    "mode": "onsite",
+    "location_country": "HK",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Summer",
+      "OCaml",
+      "Internship"
+    ]
+  },
+  {
+    "kind": "internship",
+    "title": "Software Engineer Summer Internship (London)",
+    "org": "Jane Street",
+    "url": "https://janestreet.com/join-jane-street/position/8589868002",
+    "mode": "onsite",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Trading",
+      "Summer",
+      "OCaml",
+      "Internship"
+    ]
+  },
+  {
+    "kind": "internship",
     "title": "Software Engineering Intern, BS, Summer 2027",
     "org": "Google",
     "url": "https://google.com/about/careers/applications/jobs/results/100648618540573382-software-engineering-intern-bs-summer-2027",
@@ -3472,6 +3879,22 @@
     "kind": "fellowship",
     "title": "Stipendium Hungaricum 2027/2028",
     "org": "Tempus Public Foundation",
+    "url": "https://stipendiumhungaricum.hu/apply_timeline",
+    "mode": "onsite",
+    "location_country": "HU",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Scholarship",
+      "Hungary",
+      "Study abroad"
+    ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Stipendium Hungaricum 2027/2028",
+    "org": "Tempus Public Foundation",
     "url": "https://stipendiumhungaricum.hu/apply",
     "mode": "onsite",
     "location_country": "HU",
@@ -3483,22 +3906,6 @@
       "Travel",
       "Hungary",
       "EU"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Stipendium Hungaricum 2027/2028",
-    "org": "Tempus Public Foundation",
-    "url": "https://stipendiumhungaricum.hu/apply_timeline",
-    "mode": "onsite",
-    "location_country": "HU",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Scholarship",
-      "Hungary",
-      "Study abroad"
     ]
   },
   {
@@ -3518,23 +3925,6 @@
     ]
   },
   {
-    "kind": "fellowship",
-    "title": "Türkiye Bursları 2027",
-    "org": "Türkiye Scholarships",
-    "url": "https://turkiyeburslari.gov.tr",
-    "mode": "onsite",
-    "location_country": "TR",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Scholarship",
-      "Travel",
-      "Fully funded",
-      "Masters"
-    ]
-  },
-  {
     "kind": "job",
     "title": "Ubuntu Security Engineer",
     "org": "Canonical",
@@ -3549,6 +3939,22 @@
       "Remote",
       "AppSec",
       "Linux"
+    ]
+  },
+  {
+    "kind": "conference",
+    "title": "USENIX Security 2027 student grants",
+    "org": "USENIX",
+    "url": "https://usenix.org/conference/usenixsecurity27",
+    "mode": "onsite",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "partial",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Conference",
+      "Travel grant"
     ]
   },
   {
@@ -3586,7 +3992,7 @@
     ]
   },
   {
-    "kind": "hackathon",
+    "kind": "other",
     "title": "WorldQuant BRAIN International Quant Championship 2027",
     "org": "WorldQuant",
     "url": "https://worldquant.com/brain/iqc",
