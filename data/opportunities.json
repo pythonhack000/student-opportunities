@@ -1,79 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "Thunder Code Season 01",
-    "org": null,
-    "url": "https://thunder-code-season.devfolio.co",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-09T18:30:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "AI",
-      "Design"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "AI OpenBuild",
-    "org": "AI OpenBuild",
-    "url": "https://ai-openbuild.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 150,
-    "themes": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Open Ended"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Green Shift Hacks",
-    "org": "HackathonForEveryone",
-    "url": "https://green-shift-hacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 125,
-    "themes": [
-      "Beginner Friendly",
-      "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Peninsula Innovation Hackathon",
-    "org": "bayhacks",
-    "url": "https://peninsula-innovation-hackathon.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "CTF CICADA 2026",
-    "org": null,
-    "url": "https://ctf-cicada26.devfolio.co",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T06:30:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": []
-  },
-  {
-    "kind": "hackathon",
     "title": "hackodisha-6.0",
     "org": null,
     "url": "https://hackodisha-6a.devfolio.co",
@@ -1699,6 +1626,22 @@
     ]
   },
   {
+    "kind": "hackathon",
+    "title": "BITSCTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3533",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-05T06:30:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
     "kind": "other",
     "title": "Optiver Career Kickstarter - Tech 2027",
     "org": "Optiver",
@@ -1730,6 +1673,18 @@
       "AI",
       "Germany"
     ]
+  },
+  {
+    "kind": "conference",
+    "title": "Heidelberg Laureate Forum 2027 (young researchers)",
+    "org": "Heidelberg Laureate Forum Foundation",
+    "url": "https://heidelberg-laureate-forum.org/faq",
+    "mode": "onsite",
+    "location_country": "DE",
+    "apply_deadline": "2027-02-11T22:59:00+00:00",
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "hackathon",
@@ -2683,18 +2638,6 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2707,6 +2650,18 @@
       "Remote",
       "Stipend"
     ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "job",
@@ -2980,23 +2935,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Backend",
-      "Python",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
     "mode": "online",
     "location_country": "GB",
@@ -3008,6 +2946,23 @@
       "Linux",
       "Python",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Python",
+      "Linux",
+      "Remote"
     ]
   },
   {
@@ -3065,23 +3020,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
     "mode": "online",
     "location_country": null,
@@ -3093,6 +3031,23 @@
       "Cryptography",
       "Remote",
       "Linux"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Linux",
+      "Remote"
     ]
   },
   {
