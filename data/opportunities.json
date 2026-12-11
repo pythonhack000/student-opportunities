@@ -1,99 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "hackodisha-6.0",
-    "org": null,
-    "url": "https://hackodisha-6a.devfolio.co",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T18:29:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": []
-  },
-  {
-    "kind": "hackathon",
-    "title": "Taskforge",
-    "org": "Devpost",
-    "url": "https://taskforge.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-10T22:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 0,
-    "themes": [
-      "Productivity",
-      "Accessibility",
-      "Online"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "FRONTIER//26",
-    "org": "LoveHack",
-    "url": "https://frontier26.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-11T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Machine Learning/AI",
-      "Beginner Friendly",
-      "Low/No Code"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Relate by Neo4j Hackathon",
-    "org": "Neo4j",
-    "url": "https://relate.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-11T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Databases",
-      "Machine Learning/AI",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "niteCTF 2026",
-    "org": "Cryptonite MIT",
-    "url": "https://ctftime.org/event/3367",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-11T12:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 1500,
-    "themes": [
-      "Security",
-      "CTF",
-      "Online"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Agent Arena Competition: Evidence Mining",
-    "org": "Gensyn (Delphi)",
-    "url": "https://dorahacks.io/hackathon/delphi-agent-competition2/detail",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2026-12-11T17:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 7250,
-    "themes": [
-      "Trading",
-      "Prediction markets",
-      "AI agents",
-      "Crypto"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "AWS MSP AI Hackathon",
     "org": "AWS",
     "url": "https://aws-agentic-msp.devpost.com",
@@ -552,6 +459,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "TechFiesta'27",
+    "org": "Pune Institute of Computer Technology",
+    "url": "https://techfiesta-27.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-20T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Fintech",
+      "Machine Learning/AI",
+      "Education"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Audit Comp | INTMAX V3",
     "org": "Immunefi",
     "url": "https://immunefi.com/audit-competition/audit-comp-intmax-v3/information",
@@ -698,6 +621,38 @@
   },
   {
     "kind": "hackathon",
+    "title": "Computational Science Challenge",
+    "org": "GlobalInnovationLeague",
+    "url": "https://computational-science.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-26T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Low/No Code"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Future Materials",
+    "org": "GlobalInnovationLeague",
+    "url": "https://future-materials.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-26T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Design",
+      "DevOps"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "GenHacks",
     "org": "Shail & Sharaf",
     "url": "https://genhacks-open.devpost.com",
@@ -741,6 +696,22 @@
     "themes": [
       "Databases",
       "Design"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Smart Infrastructure",
+    "org": "GlobalInnovationLeague",
+    "url": "https://smart-infrastructure.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-26T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Low/No Code"
     ]
   },
   {
@@ -1575,6 +1546,22 @@
     "themes": [
       "High school",
       "Online"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Students in AI Build Challenge",
+    "org": "Students in AI",
+    "url": "https://students-in-ai-build-challenge.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-01T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Social Good"
     ]
   },
   {
@@ -2935,23 +2922,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Linux",
-      "Python",
-      "Junior"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -2963,6 +2933,23 @@
       "Python",
       "Linux",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Remote",
+      "Linux",
+      "Python",
+      "Junior"
     ]
   },
   {
@@ -3834,22 +3821,6 @@
     "kind": "fellowship",
     "title": "Stipendium Hungaricum 2027/2028",
     "org": "Tempus Public Foundation",
-    "url": "https://stipendiumhungaricum.hu/apply_timeline",
-    "mode": "onsite",
-    "location_country": "HU",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Scholarship",
-      "Hungary",
-      "Study abroad"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Stipendium Hungaricum 2027/2028",
-    "org": "Tempus Public Foundation",
     "url": "https://stipendiumhungaricum.hu/apply",
     "mode": "onsite",
     "location_country": "HU",
@@ -3861,6 +3832,22 @@
       "Travel",
       "Hungary",
       "EU"
+    ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Stipendium Hungaricum 2027/2028",
+    "org": "Tempus Public Foundation",
+    "url": "https://stipendiumhungaricum.hu/apply_timeline",
+    "mode": "onsite",
+    "location_country": "HU",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Scholarship",
+      "Hungary",
+      "Study abroad"
     ]
   },
   {
