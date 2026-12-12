@@ -1,102 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "AWS MSP AI Hackathon",
-    "org": "AWS",
-    "url": "https://aws-agentic-msp.devpost.com",
-    "mode": "online",
-    "location_country": "Online",
-    "apply_deadline": "2026-12-11T20:00:00+00:00",
-    "funding": null,
-    "prize_usd": 64000,
-    "themes": [
-      "Machine Learning/AI",
-      "Productivity",
-      "Web"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Leo's 20th Birthday Bash",
-    "org": "Leo (DMOJ)",
-    "url": "https://ctftime.org/event/3498",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-12T01:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 512,
-    "themes": [
-      "CTF",
-      "Competitive programming",
-      "Online"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "BUILD 4 ALL",
-    "org": "CS4ALL",
-    "url": "https://build4all.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-12T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Machine Learning/AI"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "STEM For Tomorrow",
-    "org": "GlobalInnovationLeague",
-    "url": "https://stem-for-tomorrow.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-12T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 100,
-    "themes": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Westlake_Chaparrals_Hack",
-    "org": "Westlake High School",
-    "url": "https://chaparrals.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-12T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Low/No Code",
-      "Open Ended"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
-    "org": null,
-    "url": "https://ctftime.org/event/3524",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-12T10:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "CTF",
-      "Security",
-      "Jeopardy"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "AI Sprouts Winter Hackathon",
     "org": "AI Sprouts",
     "url": "https://ai-sprouts-winter-hackathon.devpost.com",
@@ -109,6 +13,21 @@
       "Beginner Friendly",
       "Machine Learning/AI",
       "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Global AI and Robotics Hackathon 2026",
+    "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+    "url": "https://aimlhacktathon2026.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-13T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Machine Learning/AI",
+      "Robotic Process Automation"
     ]
   },
   {
@@ -2704,6 +2623,22 @@
     "kind": "other",
     "title": "HackerOne bug bounty programs",
     "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
     "url": "https://hackerone.com/opportunities/all",
     "mode": "online",
     "location_country": null,
@@ -2715,22 +2650,6 @@
       "Bug bounty",
       "AppSec",
       "Remote"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "HackerOne bug bounty programs",
-    "org": "HackerOne",
-    "url": "https://hackerone.com/hackers",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Bug bounty",
-      "AppSec"
     ]
   },
   {
@@ -2922,23 +2841,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Backend",
-      "Python",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
     "mode": "online",
     "location_country": "GB",
@@ -2950,6 +2852,23 @@
       "Linux",
       "Python",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Python",
+      "Linux",
+      "Remote"
     ]
   },
   {
@@ -3007,23 +2926,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Remote",
-      "Linux"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
     "mode": "online",
     "location_country": null,
@@ -3035,6 +2937,23 @@
       "Cryptography",
       "Linux",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Remote",
+      "Linux"
     ]
   },
   {
@@ -3821,6 +3740,22 @@
     "kind": "fellowship",
     "title": "Stipendium Hungaricum 2027/2028",
     "org": "Tempus Public Foundation",
+    "url": "https://stipendiumhungaricum.hu/apply_timeline",
+    "mode": "onsite",
+    "location_country": "HU",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": [
+      "Scholarship",
+      "Hungary",
+      "Study abroad"
+    ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Stipendium Hungaricum 2027/2028",
+    "org": "Tempus Public Foundation",
     "url": "https://stipendiumhungaricum.hu/apply",
     "mode": "onsite",
     "location_country": "HU",
@@ -3832,22 +3767,6 @@
       "Travel",
       "Hungary",
       "EU"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Stipendium Hungaricum 2027/2028",
-    "org": "Tempus Public Foundation",
-    "url": "https://stipendiumhungaricum.hu/apply_timeline",
-    "mode": "onsite",
-    "location_country": "HU",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Scholarship",
-      "Hungary",
-      "Study abroad"
     ]
   },
   {
