@@ -1,29 +1,5 @@
 [
   {
-    "kind": "other",
-    "title": "Recurse Center batches Winter 2 and Spring 1, 2027",
-    "org": "Recurse Center",
-    "url": "https://recurse.com/apply",
-    "mode": "hybrid",
-    "location_country": "United States",
-    "apply_deadline": "2026-12-14T04:59:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": null
-  },
-  {
-    "kind": "hackathon",
-    "title": "Hackerz-Ember",
-    "org": null,
-    "url": "https://hackerzember.devfolio.co",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-14T06:30:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": []
-  },
-  {
     "kind": "hackathon",
     "title": "Hackfinity27",
     "org": null,
@@ -288,7 +264,7 @@
     "location_country": null,
     "apply_deadline": "2026-12-19T12:00:00+00:00",
     "funding": null,
-    "prize_usd": null,
+    "prize_usd": 625,
     "themes": [
       "CTF",
       "Security",
@@ -1141,6 +1117,22 @@
       "AI",
       "ML",
       "Kaggle"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "12 days of AI",
+    "org": "Westwood AI Club",
+    "url": "https://12-days-of-ai.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-14T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Open Ended"
     ]
   },
   {
@@ -2934,23 +2926,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Linux",
-      "Python",
-      "Junior"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -2962,6 +2937,23 @@
       "Python",
       "Linux",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Remote",
+      "Linux",
+      "Python",
+      "Junior"
     ]
   },
   {
@@ -2996,6 +2988,22 @@
       "Research",
       "AI",
       "Travel"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Larpathon",
+    "org": "Ronak Sarda",
+    "url": "https://larpathon1.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Machine Learning/AI",
+      "Open Ended",
+      "Voice skills"
     ]
   },
   {
@@ -3557,9 +3565,9 @@
     "kind": "other",
     "title": "Reddit's Game of the Day Hackathon",
     "org": "Devpost",
-    "url": "https://devpost.com/hackathons?search=Reddit+Game+of+the+Day",
+    "url": "https://devpost.com/hackathons",
     "mode": "online",
-    "location_country": null,
+    "location_country": "US",
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
@@ -3569,9 +3577,9 @@
     "kind": "other",
     "title": "Reddit's Game of the Day Hackathon",
     "org": "Devpost",
-    "url": "https://devpost.com/hackathons",
+    "url": "https://devpost.com/hackathons?search=Reddit+Game+of+the+Day",
     "mode": "online",
-    "location_country": "US",
+    "location_country": null,
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
