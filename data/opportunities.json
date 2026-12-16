@@ -1,55 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "Meltdown Hacks",
-    "org": "Markham Hackers",
-    "url": "https://meltdown-hacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-16T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Gaming",
-      "Open Ended"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "UGREEN Hackathon 2026 on AI NAS",
-    "org": "UGREEN",
-    "url": "https://ugreenhackathon.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-16T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 46000,
-    "themes": [
-      "Lifehacks",
-      "Machine Learning/AI",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "internship",
-    "title": "ETH Student Summer Research Fellowship 2027",
-    "org": "ETH Zurich, Department of Computer Science",
-    "url": "https://inf.ethz.ch/studies/summer-research-fellowship.html",
-    "mode": "onsite",
-    "location_country": "CH",
-    "apply_deadline": "2026-12-16T12:00:00+00:00",
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Research",
-      "Fully funded",
-      "Switzerland"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Arioron Think 2026",
     "org": "Arioron",
     "url": "https://arioron-think-2026.devpost.com",
@@ -604,7 +555,7 @@
     "location_country": null,
     "apply_deadline": "2026-12-27T05:00:00+00:00",
     "funding": null,
-    "prize_usd": null,
+    "prize_usd": 16000,
     "themes": [
       "Beginner Friendly",
       "Machine Learning/AI",
@@ -738,6 +689,20 @@
       "AR/VR",
       "Design",
       "Education"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "SKYVEX'27",
+    "org": null,
+    "url": "https://skyvex.devfolio.co",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-28T18:29:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI"
     ]
   },
   {
@@ -2630,6 +2595,18 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2642,18 +2619,6 @@
       "Remote",
       "Stipend"
     ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
   },
   {
     "kind": "job",
@@ -3726,22 +3691,6 @@
     "kind": "job",
     "title": "Security Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Remote",
-      "Linux"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Security Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/security-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -3753,6 +3702,22 @@
       "Linux",
       "Python",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Security Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Remote",
+      "Linux"
     ]
   },
   {
