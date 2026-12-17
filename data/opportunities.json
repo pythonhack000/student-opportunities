@@ -1,22 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "Arioron Think 2026",
-    "org": "Arioron",
-    "url": "https://arioron-think-2026.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-17T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Social Good"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Youth 4 Safe Migration Hackathon",
     "org": "IOM Tajikistan, American Space Dushanbe",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUrpjSaopnkjc3-i_xj3691WGQtywf-4ZIpq2Rv9OK1lxLcQ/viewform",
@@ -202,6 +186,22 @@
     "mode": "online",
     "location_country": null,
     "apply_deadline": "2026-12-20T00:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Sherlock'd CTF 2026 Qualifiers",
+    "org": null,
+    "url": "https://ctftime.org/event/3543",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-20T04:30:00+00:00",
     "funding": null,
     "prize_usd": null,
     "themes": [
@@ -730,7 +730,7 @@
     "location_country": null,
     "apply_deadline": "2026-12-29T12:00:00+00:00",
     "funding": null,
-    "prize_usd": null,
+    "prize_usd": 8344,
     "themes": [
       "CTF",
       "Security",
@@ -1029,6 +1029,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "LyfeHacks 2027",
+    "org": "Nerds Room Singapore",
+    "url": "https://lyfehacks.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-10T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Design",
+      "Lifehacks"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "checkpoint 1 — games for good",
     "org": "Checkpoint",
     "url": "https://checkpoint-1.devpost.com",
@@ -1202,6 +1218,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "Entropy CTF",
+    "org": null,
+    "url": "https://ctftime.org/event/3544",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-16T12:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "FrostByte",
     "org": "Vraelis",
     "url": "https://frost-byte.devpost.com",
@@ -1228,6 +1260,20 @@
     "prize_usd": 9420,
     "themes": [
       "Open Ended"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "AI-Agentathon",
+    "org": "Artificial Intelligence Society",
+    "url": "https://ai-agentathon-32407.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-18T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 375,
+    "themes": [
+      "Machine Learning/AI"
     ]
   },
   {
@@ -1345,6 +1391,22 @@
       "Beginner Friendly",
       "Mobile",
       "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "QUESTCON CTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3545",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-23T04:30:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
     ]
   },
   {
@@ -2691,6 +2753,22 @@
     "kind": "other",
     "title": "HackerOne bug bounty programs",
     "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
     "url": "https://hackerone.com/opportunities/all",
     "mode": "online",
     "location_country": null,
@@ -2702,22 +2780,6 @@
       "Bug bounty",
       "AppSec",
       "Remote"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "HackerOne bug bounty programs",
-    "org": "HackerOne",
-    "url": "https://hackerone.com/hackers",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Bug bounty",
-      "AppSec"
     ]
   },
   {
@@ -3044,23 +3106,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
     "mode": "online",
     "location_country": null,
@@ -3072,6 +3117,23 @@
       "Cryptography",
       "Remote",
       "Linux"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Linux",
+      "Remote"
     ]
   },
   {
@@ -3691,6 +3753,22 @@
     "kind": "job",
     "title": "Security Software Engineer",
     "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Remote",
+      "Linux"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Security Software Engineer",
+    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/security-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -3702,22 +3780,6 @@
       "Linux",
       "Python",
       "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Security Software Engineer",
-    "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Remote",
-      "Linux"
     ]
   },
   {
@@ -3958,18 +4020,6 @@
     "kind": "job",
     "title": "Ubuntu Security Engineer",
     "org": "Canonical",
-    "url": "https://canonical.com/careers",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": null
-  },
-  {
-    "kind": "job",
-    "title": "Ubuntu Security Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/2925180",
     "mode": "online",
     "location_country": "GB",
@@ -3982,6 +4032,18 @@
       "AppSec",
       "Linux"
     ]
+  },
+  {
+    "kind": "job",
+    "title": "Ubuntu Security Engineer",
+    "org": "Canonical",
+    "url": "https://canonical.com/careers",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "conference",
