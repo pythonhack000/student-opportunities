@@ -1,135 +1,5 @@
 [
   {
-    "kind": "hackathon",
-    "title": "Youth 4 Safe Migration Hackathon",
-    "org": "IOM Tajikistan, American Space Dushanbe",
-    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUrpjSaopnkjc3-i_xj3691WGQtywf-4ZIpq2Rv9OK1lxLcQ/viewform",
-    "mode": "hybrid",
-    "location_country": "Tajikistan",
-    "apply_deadline": "2026-12-17T09:00:00+00:00",
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "migration",
-      "anti-fraud",
-      "chatbot",
-      "social impact"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "BSides Algiers 2026 CTF",
-    "org": "Shellmates",
-    "url": "https://ctftime.org/event/3475",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-17T19:00:00+00:00",
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "CTF",
-      "Online"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Gnome Tavern Hackathon | Gno.land",
-    "org": "Gno.land",
-    "url": "https://dorahacks.io/hackathon/gnome-tavern/detail",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2026-12-18T01:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 40000,
-    "themes": [
-      "Trading",
-      "Crypto",
-      "Smart contracts",
-      "Go"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "AI Agents for Founders Challenge — HETIC 2026",
-    "org": "HETIC",
-    "url": "https://ai-agents-founders-hetic-26.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-18T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Low/No Code",
-      "Machine Learning/AI",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Hack4Service: AcessHack",
-    "org": "Hack4Service",
-    "url": "https://hack4service-neurohack.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-18T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 35,
-    "themes": [
-      "Design",
-      "Education",
-      "Health"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Innovate for Impact",
-    "org": "GlobalInnovationLeague",
-    "url": "https://innovate-for-impact-32265.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-18T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Education"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Ryze Hacks 2026",
-    "org": "ryze",
-    "url": "https://ryzehacks.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-18T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 3260,
-    "themes": [
-      "Education",
-      "Beginner Friendly",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Women in Data 2026",
-    "org": "women in data",
-    "url": "https://women-in-data-2026.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-18T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Education",
-      "Fintech",
-      "Machine Learning/AI"
-    ]
-  },
-  {
     "kind": "job",
     "title": "AI Creative Engineer (Python, contract)",
     "org": "Elvoro",
@@ -2657,18 +2527,6 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2681,6 +2539,18 @@
       "Remote",
       "Stipend"
     ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "job",
@@ -3005,23 +2875,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Backend",
-      "Python",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
     "mode": "online",
     "location_country": "GB",
@@ -3033,6 +2886,23 @@
       "Linux",
       "Python",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Python",
+      "Linux",
+      "Remote"
     ]
   },
   {
