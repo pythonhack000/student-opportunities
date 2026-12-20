@@ -2,7 +2,7 @@
 
 Free and funded hackathons, CTFs, fellowships, internships, summer schools and remote jobs for students. Nothing here asks you to pay a fee. The list rebuilds itself every day, and anything past its deadline drops off. Check who can apply on each official page.
 
-**252 open right now, 26 close within a week.** Last update: December 19, 2026.
+**249 open right now, 23 close within a week.** Last update: December 20, 2026.
 
 - Add every deadline to your calendar: subscribe to [`deadlines.ics`](https://raw.githubusercontent.com/pythonhack000/student-opportunities/main/deadlines.ics) in Google Calendar (Other calendars, From URL) or Apple Calendar.
 - Use the data in your own project: [`data/opportunities.json`](data/opportunities.json).
@@ -12,21 +12,21 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 - [Fellowships and funded programs](#fellowships-and-funded-programs) (15)
 - [Internships](#internships) (30)
 - [Summer schools](#summer-schools) (6)
-- [Hackathons and CTFs](#hackathons-and-ctfs) (104)
+- [Hackathons and CTFs](#hackathons-and-ctfs) (99)
 - [Conferences](#conferences) (13)
 - [Free courses](#free-courses) (9)
-- [Remote jobs](#remote-jobs) (59)
-- [Other](#other) (16)
+- [Remote jobs](#remote-jobs) (58)
+- [Other](#other) (19)
 
 ## Fellowships and funded programs
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [MLH Fellowship Spring 2027 (Software Engineering)](https://fellowship.mlh.io) | Major League Hacking | Jan 04, 2027 (in 16 days) | Online | Fully funded | Remote, Open source, Fellowship |
-| [Global UGRAD 2027-2028 (Tajikistan)](https://tj.usembassy.gov/global-undergraduate-exchange-program-2027-2028) | U.S. Department of State / U.S. Embassy Dushanbe | Jan 11, 2027 (in 23 days) | On site, US | Fully funded | Exchange, Fully funded, USA |
-| [Stipendium Hungaricum 2027/28](https://stipendiumhungaricum.hu) | Hungarian Government | Jan 15, 2027 (in 27 days) | On site, HU | Fully funded | Scholarship, Europe, Study abroad |
-| [Türkiye Bursları 2027](https://turkiyeburslari.gov.tr) | YTB (Türkiye Scholarships) | Feb 20, 2027 (in 63 days) | On site, TR | Fully funded | Scholarship, Study abroad, Turkey |
-| [Google Summer of Code 2027](https://developers.google.com/open-source/gsoc/timeline) | Google | Mar 30, 2027 (in 101 days) | Online | Fully funded | Open source, Summer, Remote |
+| [MLH Fellowship Spring 2027 (Software Engineering)](https://fellowship.mlh.io) | Major League Hacking | Jan 04, 2027 (in 15 days) | Online | Fully funded | Remote, Open source, Fellowship |
+| [Global UGRAD 2027-2028 (Tajikistan)](https://tj.usembassy.gov/global-undergraduate-exchange-program-2027-2028) | U.S. Department of State / U.S. Embassy Dushanbe | Jan 11, 2027 (in 22 days) | On site, US | Fully funded | Exchange, Fully funded, USA |
+| [Stipendium Hungaricum 2027/28](https://stipendiumhungaricum.hu) | Hungarian Government | Jan 15, 2027 (in 26 days) | On site, HU | Fully funded | Scholarship, Europe, Study abroad |
+| [Türkiye Bursları 2027](https://turkiyeburslari.gov.tr) | YTB (Türkiye Scholarships) | Feb 20, 2027 (in 62 days) | On site, TR | Fully funded | Scholarship, Study abroad, Turkey |
+| [Google Summer of Code 2027](https://developers.google.com/open-source/gsoc/timeline) | Google | Mar 30, 2027 (in 100 days) | Online | Fully funded | Open source, Summer, Remote |
 | [Chinese Government Scholarship 2027/2028 (Type A)](https://studyinchina.csc.edu.cn) | China Scholarship Council | Rolling | On site, CN | Fully funded | Scholarship, Travel, China |
 | [Global UGRAD](https://globalugrad.smapply.us) | World Learning / US State Dept | Rolling | On site, US | Fully funded |  |
 | [Google Summer of Code 2027](https://developers.google.com/open-source/gsoc/faq) | Google | Rolling | Online | Fully funded |  |
@@ -42,11 +42,11 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [RC Trust Summer Internship 2027 (Trustworthy Data Science and Security)](https://rc-trust.ai/career/internship-program) | Research Center Trustworthy Data Science and Security | Dec 31, 2026 (in 12 days) | On site, DE | Fully funded | Security, Research, Fully funded |
-| [CERN openlab Summer Student Programme 2027](https://openlab.cern/cern-openlab-summer-student-programme) | CERN openlab | Jan 21, 2027 (in 33 days) | On site, CH | Fully funded | Summer, Research, Switzerland |
-| [CERN Summer Student Programme 2027 (Non-Member State)](https://careers.cern/summer) | CERN | Jan 21, 2027 (in 33 days) | On site, CH | Fully funded | Summer, Research, Switzerland |
-| [T-Bank internships, spring 2027 intake](https://education.tbank.ru) | T-Bank | Jan 31, 2027 (in 43 days) | Hybrid, RU | Free | Internship, Backend, Fintech |
-| [Summer@EPFL 2028 Research Fellowship](https://summer.epfl.ch) | EPFL | Nov 29, 2027 (in 345 days) | On site, CH | Fully funded | Research, Summer, Switzerland |
+| [RC Trust Summer Internship 2027 (Trustworthy Data Science and Security)](https://rc-trust.ai/career/internship-program) | Research Center Trustworthy Data Science and Security | Dec 31, 2026 (in 11 days) | On site, DE | Fully funded | Security, Research, Fully funded |
+| [CERN openlab Summer Student Programme 2027](https://openlab.cern/cern-openlab-summer-student-programme) | CERN openlab | Jan 21, 2027 (in 32 days) | On site, CH | Fully funded | Summer, Research, Switzerland |
+| [CERN Summer Student Programme 2027 (Non-Member State)](https://careers.cern/summer) | CERN | Jan 21, 2027 (in 32 days) | On site, CH | Fully funded | Summer, Research, Switzerland |
+| [T-Bank internships, spring 2027 intake](https://education.tbank.ru) | T-Bank | Jan 31, 2027 (in 42 days) | Hybrid, RU | Free | Internship, Backend, Fintech |
+| [Summer@EPFL 2028 Research Fellowship](https://summer.epfl.ch) | EPFL | Nov 29, 2027 (in 344 days) | On site, CH | Fully funded | Research, Summer, Switzerland |
 | [Campus Python Software Engineer (Intern)](https://jumptrading.com/hr/job?gh_jid=8027923) | Jump Trading | Rolling | On site, HK | Fully funded | Trading, Quant, Python |
 | [Campus Quantitative Researcher (Intern)](https://jumptrading.com/hr/job?gh_jid=8010307) | Jump Trading | Rolling | On site, GB | Fully funded | Trading, Quant, Machine Learning |
 | [CIS Max Planck Research Internship](https://cis.mpg.de/internships) | Max Planck Institutes (Informatics, Software Systems, Security and Privacy) | Rolling | On site, DE | Fully funded | Research, Security, Germany |
@@ -88,107 +88,102 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [Cyber Ninja CTF 2026 - BLACKOUT](https://ctftime.org/event/3490) |  | Dec 19, 2026 (today) **(soon)** | Online |  | CTF, Security, Jeopardy |
-| [BackdoorCTF 2026](https://ctftime.org/event/3472) |  | Dec 19, 2026 (today) **(soon)** | Online | $625 prizes | CTF, Security, Jeopardy |
-| [Chain Forge](https://chain-forge.devfolio.co) |  | Dec 19, 2026 (today) **(soon)** | Online |  |  |
-| [Synchrony Infosec University Hackathon 2026](https://ctftime.org/event/3537) |  | Dec 20, 2026 (tomorrow) **(soon)** | Online |  | CTF, Security, Jeopardy |
-| [Sherlock'd CTF 2026 Qualifiers](https://ctftime.org/event/3543) |  | Dec 20, 2026 (tomorrow) **(soon)** | Online |  | CTF, Security, Jeopardy |
-| [AccessED Hacks](https://accessed-hacks.devpost.com) | AccessEDnpo | Dec 20, 2026 (tomorrow) **(soon)** | Online | $225 prizes | Beginner Friendly, Education, Social Good |
-| [Global Perceive Drawing Challenge](https://perceive-drawing-challenge.devpost.com) | Perceive | Dec 20, 2026 (tomorrow) **(soon)** | Online | $50 prizes | Beginner Friendly, Design, Music/Art |
-| [Hackstead: Winterfest](https://hackstead.devpost.com) | Hackstead | Dec 20, 2026 (tomorrow) **(soon)** | Online | $2,830 prizes | Beginner Friendly, Machine Learning/AI |
-| [OVO Hack 48](https://ovo-hack-48.devpost.com) | Ovo Talent | Dec 20, 2026 (tomorrow) **(soon)** | Online |  | Beginner Friendly, Machine Learning/AI, Productivity |
-| [TechFiesta'27](https://techfiesta-27.devpost.com) | Pune Institute of Computer Technology | Dec 20, 2026 (tomorrow) **(soon)** | Online |  | Fintech, Machine Learning/AI, Education |
-| [Audit Comp \| INTMAX V3](https://immunefi.com/audit-competition/audit-comp-intmax-v3/information) | Immunefi | Dec 20, 2026 (tomorrow) **(soon)** | Online | $21,000 prizes | Security, Crypto, Audit |
-| [Audit Comp \| Polyester](https://immunefi.com/audit-competition/audit-comp-polyester/information) | Immunefi | Dec 20, 2026 (tomorrow) **(soon)** | Online | $25,000 prizes | Security, Trading, Smart contracts |
-| [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com) | Arbiter  | Dec 21, 2026 (in 2 days) **(soon)** | Online | $7,800 prizes | Beginner Friendly, Machine Learning/AI, Open Ended |
-| [hack55](https://hack55.devpost.com) | hack55 | Dec 21, 2026 (in 2 days) **(soon)** | Online |  | Beginner Friendly, Social Good |
-| [Codegeist 2026](https://codegeist2026.devpost.com) | Atlassian / Devpost | Dec 22, 2026 (in 3 days) **(soon)** | Online | $120,000 prizes | Machine Learning/AI, Enterprise, Productivity |
-| [Inceptrix 3.0](https://inceptrix-hackathon.devpost.com) | Tech Council - Jain Univeristy | Dec 24, 2026 (in 5 days) **(soon)** | Online |  | Beginner Friendly, Education, Web |
-| [Operacion Carbon 2026](https://ctftime.org/event/3540) |  | Dec 25, 2026 (in 6 days) **(soon)** | Online |  | CTF, Security, Jeopardy |
-| [idktheCTF 2026](https://ctftime.org/event/3429) |  | Dec 26, 2026 (in 7 days) **(soon)** | Online | $7,400 prizes | CTF, Security, Jeopardy |
-| [BioDiscovery: Exploring the Science of Life](https://biodiscovery.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, COVID-19, Education |
-| [Computational Science Challenge](https://computational-science.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, Education, Low/No Code |
-| [Future Materials](https://future-materials.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, Design, DevOps |
-| [GenHacks](https://genhacks-open.devpost.com) | Shail & Sharaf | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, IoT, Machine Learning/AI |
-| [GenomeX: Decoding the Blueprint of Life](https://genomex.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | AR/VR, Beginner Friendly, Education |
-| [NeuroQuest - Exploring the Science of the Mind](https://neuro-quest.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Databases, Design |
-| [Smart Infrastructure](https://smart-infrastructure.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, Education, Low/No Code |
-| [AI for Humanity](https://ai-for-humanity.devpost.com) | GlobalInnovationLeague | Dec 27, 2026 (in 8 days) | Online |  | AR/VR, Beginner Friendly, Design |
-| [checkpoint x lineage — unfinished business](https://checkpoint-x-lineage.devpost.com) | Checkpoint | Dec 27, 2026 (in 8 days) | Online | $16,000 prizes | Beginner Friendly, Machine Learning/AI, Open Ended |
-| [ForgeHacks December 2026](https://forgehacks-december-2026.devpost.com) | ForgeHacks | Dec 27, 2026 (in 8 days) | Online | $11,808 prizes | Online, Hackathon |
-| [Global FinTech Innovation Challenge 2026](https://global-fintech-2026.devpost.com) | GlobalInnovationLeague | Dec 27, 2026 (in 8 days) | Online |  | Beginner Friendly, Fintech, Machine Learning/AI |
-| [NeuroAI Hackathon](https://neuroai-hackathon.devpost.com) | NeuroAI Initiative | Dec 27, 2026 (in 8 days) | Online | $50 prizes | Machine Learning/AI, Mobile, Web |
-| [ASIS CTF Finals 2026](https://ctftime.org/event/3062) |  | Dec 27, 2026 (in 8 days) | Online |  | CTF, Security, Jeopardy |
-| [pothloe CTF 2026](https://ctftime.org/event/3516) |  | Dec 27, 2026 (in 8 days) | Online |  | CTF, Security, Jeopardy |
-| [UrbanForge: Engineering Tomorrow's Cities](https://urbanforge.devpost.com) | GlobalInnovationLeague | Dec 28, 2026 (in 9 days) | Online |  | AR/VR, Design, Education |
-| [SKYVEX'27](https://skyvex.devfolio.co) |  | Dec 28, 2026 (in 9 days) | Online |  | AI |
-| [ConstructEd 2026](https://constructed-2026.devpost.com) | LeapOn | Dec 29, 2026 (in 10 days) | Online | $500 prizes | Education, Machine Learning/AI, Open Ended |
-| [THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://ctftime.org/event/3511) |  | Dec 29, 2026 (in 10 days) | Online | $8,344 prizes | CTF, Security, Jeopardy |
-| [CrackleHacks](https://cracklehacks.devpost.com) | Hyperlattice | Dec 30, 2026 (in 11 days) | Online | $20 prizes | Education, Gaming, Web |
-| [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](https://305codefestdec2026.devpost.com) | COLORSTACKatFIU | Dec 31, 2026 (in 12 days) | Online |  | Beginner Friendly, Cybersecurity, Education |
-| [CSAI RESEARCH \| WINTER 26](https://csai-research-winter-26.devpost.com) | Cal Poly San Luis Obispo | Dec 31, 2026 (in 12 days) | Online | $1,000 prizes | Machine Learning/AI |
-| [Global Open source competition (Elite Coders Winter of Code)](https://ecwoc.devpost.com) | elite coders | Dec 31, 2026 (in 12 days) | Online |  | Beginner Friendly, Low/No Code, Open Ended |
-| [HackTheFashion Global'26](https://hackthefashion-global-26.devpost.com) | HackTheFashion | Dec 31, 2026 (in 12 days) | Online | $10,000 prizes | Online, Hackathon, Fashion |
-| [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com) | Binnovative | Jan 02, 2027 (in 14 days) | Online |  | Music/Art, Beginner Friendly, Open Ended |
-| [GaianSpace Perihelion CTF 2027](https://ctftime.org/event/3492) |  | Jan 02, 2027 (in 14 days) | Online |  | CTF, Security, Jeopardy |
-| [Google - Agent Harness on Physical-Engineering's Last Exam](https://kaggle.com/competitions/physical-engineerings-last-exam) | Google / Kaggle | Jan 05, 2027 (in 17 days) | Online | $400,000 prizes | AI, Agents, Kaggle |
-| [SANS Holiday Hack Challenge 2026](https://sans.org/cyber-ranges/holiday-hack-challenge) | SANS | Jan 06, 2027 (in 18 days) | Online | Free | Security, CTF, Winter |
-| [Codeathon '27](https://codeathon-27.devpost.com) | SECE | Jan 06, 2027 (in 18 days) | Online |  | Blockchain, Cybersecurity, Machine Learning/AI |
-| [CodeTheCure Winter Hackathon](https://codethecure-winter-hackathon.devpost.com) | CodeTheCure | Jan 06, 2027 (in 18 days) | Online | Free | Health, AI, Students |
-| [BearcatCTF 2027](https://ctftime.org/event/3542) |  | Jan 06, 2027 (in 18 days) | Online |  | CTF, Security, Jeopardy |
-| [NFL Big Data Bowl 2027](https://kaggle.com/c/nfl-big-data-bowl-2027) | NFL / Kaggle | Jan 06, 2027 (in 18 days) | Online | $100,000 prizes | Data science, Kaggle, Sports |
-| [MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com) | Independent Student Organizer | Jan 08, 2027 (in 20 days) | Online |  | Beginner Friendly, Web, Design |
-| [UofTCTF 2027](https://ctftime.org/event/3508) |  | Jan 09, 2027 (in 21 days) | Online |  | CTF, Security, Jeopardy |
-| [AI in Finance: Investing & Financial Decisions](https://ai-in-finance-investing.devpost.com) | Open Health AI Collective | Jan 10, 2027 (in 22 days) | Online |  | Beginner Friendly, Fintech, Machine Learning/AI |
-| [LyfeHacks 2027](https://lyfehacks.devpost.com) | Nerds Room Singapore | Jan 10, 2027 (in 22 days) | Online |  | Beginner Friendly, Design, Lifehacks |
-| [checkpoint 1 — games for good](https://checkpoint-1.devpost.com) | Checkpoint | Jan 10, 2027 (in 22 days) | Online | $15,560 prizes | Games, Teens, 48h |
-| [CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com) | Computer Science and AI Circle @ IISH | Jan 11, 2027 (in 23 days) | Online |  | Education, Machine Learning/AI, Social Good |
-| [Name That LLM](https://kaggle.com/competitions/name-that-llm) | Kaggle | Jan 13, 2027 (in 25 days) | Online | $50,000 prizes | AI, ML, Kaggle |
-| [12 days of AI](https://12-days-of-ai.devpost.com) | Westwood AI Club | Jan 14, 2027 (in 26 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
-| [Syntax Summit](https://syntax-summit.devpost.com) | Student Organization | Jan 14, 2027 (in 26 days) | Online |  | DevOps, Machine Learning/AI, Robotic Process Automation |
-| [Code for Humanity](https://code-for-humanity.devpost.com) | nill | Jan 15, 2027 (in 27 days) | Online |  | Education, Machine Learning/AI, Web |
-| [Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com) | Steel City Codes | Jan 15, 2027 (in 27 days) | Online |  | Beginner Friendly, Health, Machine Learning/AI |
-| [JordanSec CTF 2027](https://ctftime.org/event/3514) |  | Jan 15, 2027 (in 27 days) | Online |  | CTF, Security, Jeopardy |
-| [Entropy CTF](https://ctftime.org/event/3544) |  | Jan 16, 2027 (in 28 days) | Online |  | CTF, Security, Jeopardy |
-| [FrostByte](https://frost-byte.devpost.com) | Vraelis | Jan 17, 2027 (in 29 days) | Online | $1,000 prizes | Health, Machine Learning/AI, Social Good |
-| [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com) | Syntax Hacks Team | Jan 17, 2027 (in 29 days) | Online | $9,420 prizes | Open Ended |
-| [AI-Agentathon](https://ai-agentathon-32407.devpost.com) | Artificial Intelligence Society | Jan 18, 2027 (in 30 days) | Online | $375 prizes | Machine Learning/AI |
-| [ContextCon: Remember Everything](https://hackerearth.com/challenges/hackathon/contextcon-remember-everything) | Yugabyte (Meko) | Jan 18, 2027 (in 30 days) | Online | $10,000 prizes | AI agents, MCP, Solo OK |
-| [Cosmo Hacks 2026](https://cosmohacks.devpost.com) | Cosmo Hacks | Jan 18, 2027 (in 30 days) | Online | $600 prizes | Students, Community, Solo OK |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | Google Quantum AI / Kaggle | Jan 20, 2027 (in 32 days) | Online | $150,000 prizes | Quantum, Algorithms, Kaggle |
-| [Innovation AI](https://innovation-ai.devpost.com) | Butt Networks | Jan 22, 2027 (in 34 days) | Online |  | Beginner Friendly, Mobile, Web |
-| [QUESTCON CTF 2027](https://ctftime.org/event/3545) |  | Jan 23, 2027 (in 35 days) | Online |  | CTF, Security, Jeopardy |
-| [unihacks](https://unihacks-youth.devpost.com) | VidOpt LLC | Jan 25, 2027 (in 37 days) | Online |  | Beginner Friendly, Education, Social Good |
-| [Rawstrix CTF 2027](https://ctftime.org/event/3530) |  | Jan 26, 2027 (in 38 days) | Online |  | CTF, Security, Jeopardy |
-| [Santa 2026 - The Elf Calculator](https://kaggle.com/competitions/santa-2026) | Kaggle | Jan 28, 2027 (in 40 days) | Online | $50,000 prizes | Algorithms, Optimization, Kaggle |
-| [HACKRISE'26](https://hackrise-26.devpost.com) | Mulearn MBCCET  | Jan 31, 2027 (in 43 days) | Online |  | DevOps, Machine Learning/AI, Web |
-| [HackOut! 2027](https://hackout-branchout.devpost.com) | BranchOut! | Feb 01, 2027 (in 44 days) | Online | $3,000 prizes | High school, Online |
-| [Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com) | Students in AI | Feb 01, 2027 (in 44 days) | Online |  | Beginner Friendly, Machine Learning/AI, Social Good |
-| [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com) | SunnyHacks | Feb 01, 2027 (in 44 days) | Online |  | Beginner Friendly, Machine Learning/AI, Productivity |
-| [Build with AI - PICO Space Program](https://pico-space-program.devpost.com) | XR Bootcamp GmbH / PICO | Feb 01, 2027 (in 44 days) | Online | $50,000 prizes | XR, Unity, AI |
-| [HackTitan](https://hacktitan.devpost.com) | IWU | Feb 04, 2027 (in 47 days) | Online | $10,000 prizes | Beginner Friendly, Databases, DevOps |
-| [BITSCTF 2027](https://ctftime.org/event/3533) |  | Feb 05, 2027 (in 48 days) | Online |  | CTF, Security, Jeopardy |
-| [AGENTRA 2K26](https://agentra-2k26.devpost.com) | Innovation Hacks | Feb 12, 2027 (in 55 days) | Online |  | Machine Learning/AI, Open Ended, Productivity |
-| [BurHacks - AI For The Little Things](https://burhacks.devpost.com) | BurHacks | Feb 12, 2027 (in 55 days) | Online | $2,000 prizes | AR/VR, Machine Learning/AI, Open Ended |
-| [AI for Human Impact](https://aiforhumanimpact.devpost.com) | NNEA (Stanford-affiliated student team) | Feb 13, 2027 (in 56 days) | Online | $10,200 prizes | AI, Health, Education |
-| [AI for Human Impact: A Global BASIS Hackathon](https://basisglobalhackathon.devpost.com) | BASIS Independent Silicon Valley | Feb 13, 2027 (in 56 days) | Online | $10,200 prizes | AI, High school, Teams |
-| [MedTech Innovators Challenge](https://medtech-innovators-challenge.devfolio.co) |  | Feb 14, 2027 (in 57 days) | Online |  | AI, HealthTech |
-| [Teens in AI Global Challenge 2027](https://teens-in-ai.devpost.com) | Teens in AI | Feb 15, 2027 (in 58 days) | Online |  | Databases, Web, Beginner Friendly |
-| [MEGA Hackathon 2027](https://megahackathon-27.devpost.com) | MegaHackathonLeague | Feb 21, 2027 (in 64 days) | Online |  | COVID-19, Health, Beginner Friendly |
-| [Launchly Project Sprint](https://launchlyapp.devpost.com) | Launchly | Feb 24, 2027 (in 67 days) | Online | $1,500 prizes | Beginner Friendly, Open Ended, Social Good |
-| [delete](https://lancerhacks-x-32289.devpost.com) | Build305 | Feb 28, 2027 (in 71 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
-| [JanHacks 2027](https://janhacks-2027.devpost.com) | JanHacks | Mar 01, 2027 (in 72 days) | Online |  | Beginner Friendly, Design, Open Ended |
-| [Generalist Gaming Agent](https://kaggle.com/competitions/generalist-gaming-agent) | GARC / Kaggle | Mar 01, 2027 (in 72 days) | Online | $50,000 prizes | AI, Agents, Games |
-| [WiCS Hackathon](https://wics-hackathon.devpost.com) | MLH | Mar 02, 2027 (in 73 days) | Online |  | Beginner Friendly, Design, Education |
-| [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com) | nebius | Mar 11, 2027 (in 82 days) | Online | $50,000 prizes | Machine Learning/AI, Beginner Friendly, Robotic Process Automation |
-| [Build Beyond Hackathon](https://build-beyond.devpost.com) | OSC | Mar 15, 2027 (in 86 days) | Online | $5,000 prizes | Beginner Friendly, Open Ended, Productivity |
-| [GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes](https://gnec-hackathon-2027-winter.devpost.com) | Global NGO Executive Committee | Mar 26, 2027 (in 97 days) | Online | $700 prizes | Beginner Friendly, Education, Social Good |
-| [MACHINE AGE](https://machineage.devpost.com) | Paramam | Mar 31, 2027 (in 102 days) | Online | $10,000 prizes | AI, Devpost, Long sprint |
-| [KeanUHackThis 2027](https://keauhackthis-2027.devpost.com) | Kean University | Apr 03, 2027 (in 105 days) | Online |  | Machine Learning/AI, Web |
-| [Knightlytics](https://knightlytics.devpost.com) | UCF | Apr 11, 2027 (in 113 days) | Online | $100 prizes | Beginner Friendly, Databases, Machine Learning/AI |
-| [PhysTech 2027: Physical Activity and Technology Hack Day](https://phystech2027.devpost.com) | Binnovative | Jun 26, 2027 (in 189 days) | Online |  | Beginner Friendly, Health, Open Ended |
-| [checkpoint 2 — build it better](https://checkpoint-2.devpost.com) | Checkpoint | Jul 11, 2027 (in 204 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
-| [Brewing Codes 4.0](https://brewing-codes-4-0.devpost.com) | HARD MODE | Mar 27, 2028 (in 464 days) | Online |  | Low/No Code, Machine Learning/AI, Web |
+| [Audit Comp \| INTMAX V3](https://immunefi.com/audit-competition/audit-comp-intmax-v3/information) | Immunefi | Dec 20, 2026 (today) **(soon)** | Online | $21,000 prizes | Security, Crypto, Audit |
+| [Audit Comp \| Polyester](https://immunefi.com/audit-competition/audit-comp-polyester/information) | Immunefi | Dec 20, 2026 (today) **(soon)** | Online | $25,000 prizes | Security, Trading, Smart contracts |
+| [Arbiter Hacks V1](https://arbiter-hacks-v1.devpost.com) | Arbiter  | Dec 21, 2026 (tomorrow) **(soon)** | Online | $7,800 prizes | Beginner Friendly, Machine Learning/AI, Open Ended |
+| [hack55](https://hack55.devpost.com) | hack55 | Dec 21, 2026 (tomorrow) **(soon)** | Online |  | Beginner Friendly, Social Good |
+| [Inceptrix 3.0](https://inceptrix-hackathon.devpost.com) | Tech Council - Jain Univeristy | Dec 24, 2026 (in 4 days) **(soon)** | Online |  | Beginner Friendly, Education, Web |
+| [Operacion Carbon 2026](https://ctftime.org/event/3540) |  | Dec 25, 2026 (in 5 days) **(soon)** | Online |  | CTF, Security, Jeopardy |
+| [idktheCTF 2026](https://ctftime.org/event/3429) |  | Dec 26, 2026 (in 6 days) **(soon)** | Online | $7,400 prizes | CTF, Security, Jeopardy |
+| [BioDiscovery: Exploring the Science of Life](https://biodiscovery.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Beginner Friendly, COVID-19, Education |
+| [BYPASS CTF 2026–27 Qualifiers](https://ctftime.org/event/3548) |  | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | CTF, Security, Jeopardy |
+| [Computational Science Challenge](https://computational-science.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Beginner Friendly, Education, Low/No Code |
+| [Future Materials](https://future-materials.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Beginner Friendly, Design, DevOps |
+| [GenHacks](https://genhacks-open.devpost.com) | Shail & Sharaf | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Beginner Friendly, IoT, Machine Learning/AI |
+| [GenomeX: Decoding the Blueprint of Life](https://genomex.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | AR/VR, Beginner Friendly, Education |
+| [NeuroQuest - Exploring the Science of the Mind](https://neuro-quest.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Databases, Design |
+| [Smart Infrastructure](https://smart-infrastructure.devpost.com) | GlobalInnovationLeague | Dec 26, 2026 (in 6 days) **(soon)** | Online |  | Beginner Friendly, Education, Low/No Code |
+| [AI for Humanity](https://ai-for-humanity.devpost.com) | GlobalInnovationLeague | Dec 27, 2026 (in 7 days) **(soon)** | Online |  | AR/VR, Beginner Friendly, Design |
+| [checkpoint x lineage — unfinished business](https://checkpoint-x-lineage.devpost.com) | Checkpoint | Dec 27, 2026 (in 7 days) **(soon)** | Online | $16,000 prizes | Beginner Friendly, Machine Learning/AI, Open Ended |
+| [ForgeHacks December 2026](https://forgehacks-december-2026.devpost.com) | ForgeHacks | Dec 27, 2026 (in 7 days) **(soon)** | Online | $11,808 prizes | Online, Hackathon |
+| [Global FinTech Innovation Challenge 2026](https://global-fintech-2026.devpost.com) | GlobalInnovationLeague | Dec 27, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, Fintech, Machine Learning/AI |
+| [Global Mathematical Modeling & Innovation Challenge](https://gil-math-modeling.devpost.com) | GlobalInnovationLeague | Dec 27, 2026 (in 7 days) **(soon)** | Online |  | Beginner Friendly, Education, Low/No Code |
+| [NeuroAI Hackathon](https://neuroai-hackathon.devpost.com) | NeuroAI Initiative | Dec 27, 2026 (in 7 days) **(soon)** | Online | $50 prizes | Machine Learning/AI, Mobile, Web |
+| [ASIS CTF Finals 2026](https://ctftime.org/event/3062) |  | Dec 27, 2026 (in 7 days) **(soon)** | Online |  | CTF, Security, Jeopardy |
+| [pothloe CTF 2026](https://ctftime.org/event/3516) |  | Dec 27, 2026 (in 7 days) **(soon)** | Online |  | CTF, Security, Jeopardy |
+| [UrbanForge: Engineering Tomorrow's Cities](https://urbanforge.devpost.com) | GlobalInnovationLeague | Dec 28, 2026 (in 8 days) | Online |  | AR/VR, Design, Education |
+| [AutoReply CTF 2026](https://ctftime.org/event/3547) |  | Dec 28, 2026 (in 8 days) | Online |  | CTF, Security, Jeopardy |
+| [SKYVEX'27](https://skyvex.devfolio.co) |  | Dec 28, 2026 (in 8 days) | Online |  | AI |
+| [ConstructEd 2026](https://constructed-2026.devpost.com) | LeapOn | Dec 29, 2026 (in 9 days) | Online | $500 prizes | Education, Machine Learning/AI, Open Ended |
+| [THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://ctftime.org/event/3511) |  | Dec 29, 2026 (in 9 days) | Online | $8,344 prizes | CTF, Security, Jeopardy |
+| [CrackleHacks](https://cracklehacks.devpost.com) | Hyperlattice | Dec 30, 2026 (in 10 days) | Online | $20 prizes | Education, Gaming, Web |
+| [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](https://305codefestdec2026.devpost.com) | COLORSTACKatFIU | Dec 31, 2026 (in 11 days) | Online |  | Beginner Friendly, Cybersecurity, Education |
+| [CSAI RESEARCH \| WINTER 26](https://csai-research-winter-26.devpost.com) | Cal Poly San Luis Obispo | Dec 31, 2026 (in 11 days) | Online | $1,000 prizes | Machine Learning/AI |
+| [Global Open source competition (Elite Coders Winter of Code)](https://ecwoc.devpost.com) | elite coders | Dec 31, 2026 (in 11 days) | Online |  | Beginner Friendly, Low/No Code, Open Ended |
+| [HackTheFashion Global'26](https://hackthefashion-global-26.devpost.com) | HackTheFashion | Dec 31, 2026 (in 11 days) | Online | $10,000 prizes | Online, Hackathon, Fashion |
+| [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com) | Binnovative | Jan 02, 2027 (in 13 days) | Online |  | Music/Art, Beginner Friendly, Open Ended |
+| [GaianSpace Perihelion CTF 2027](https://ctftime.org/event/3492) |  | Jan 02, 2027 (in 13 days) | Online |  | CTF, Security, Jeopardy |
+| [AQX Sports Analytics Data Bowl 5.0](https://aqxanalyticsfive.devpost.com) | Devpost | Jan 05, 2027 (in 16 days) | Online |  | Beginner Friendly, Databases, Gaming |
+| [Google - Agent Harness on Physical-Engineering's Last Exam](https://kaggle.com/competitions/physical-engineerings-last-exam) | Google / Kaggle | Jan 05, 2027 (in 16 days) | Online | $400,000 prizes | AI, Agents, Kaggle |
+| [SANS Holiday Hack Challenge 2026](https://sans.org/cyber-ranges/holiday-hack-challenge) | SANS | Jan 06, 2027 (in 17 days) | Online | Free | Security, CTF, Winter |
+| [Codeathon '27](https://codeathon-27.devpost.com) | SECE | Jan 06, 2027 (in 17 days) | Online |  | Blockchain, Cybersecurity, Machine Learning/AI |
+| [CodeTheCure Winter Hackathon](https://codethecure-winter-hackathon.devpost.com) | CodeTheCure | Jan 06, 2027 (in 17 days) | Online | Free | Health, AI, Students |
+| [BearcatCTF 2027](https://ctftime.org/event/3542) |  | Jan 06, 2027 (in 17 days) | Online |  | CTF, Security, Jeopardy |
+| [NFL Big Data Bowl 2027](https://kaggle.com/c/nfl-big-data-bowl-2027) | NFL / Kaggle | Jan 06, 2027 (in 17 days) | Online | $100,000 prizes | Data science, Kaggle, Sports |
+| [MOROCCO DEV CHALLENGE 2027](https://morocco-dev-challenge-2027.devpost.com) | Independent Student Organizer | Jan 08, 2027 (in 19 days) | Online |  | Beginner Friendly, Web, Design |
+| [UofTCTF 2027](https://ctftime.org/event/3508) |  | Jan 09, 2027 (in 20 days) | Online |  | CTF, Security, Jeopardy |
+| [New Year CTF 2027](https://ctftime.org/event/3549) |  | Jan 09, 2027 (in 20 days) | Online |  | CTF, Security, Jeopardy |
+| [AI in Finance: Investing & Financial Decisions](https://ai-in-finance-investing.devpost.com) | Open Health AI Collective | Jan 10, 2027 (in 21 days) | Online |  | Beginner Friendly, Fintech, Machine Learning/AI |
+| [LyfeHacks 2027](https://lyfehacks.devpost.com) | Nerds Room Singapore | Jan 10, 2027 (in 21 days) | Online |  | Beginner Friendly, Design, Lifehacks |
+| [checkpoint 1 — games for good](https://checkpoint-1.devpost.com) | Checkpoint | Jan 10, 2027 (in 21 days) | Online | $15,560 prizes | Games, Teens, 48h |
+| [CSAIC Hack-AI-Thon](https://csaic-hackaithon.devpost.com) | Computer Science and AI Circle @ IISH | Jan 11, 2027 (in 22 days) | Online |  | Education, Machine Learning/AI, Social Good |
+| [Name That LLM](https://kaggle.com/competitions/name-that-llm) | Kaggle | Jan 13, 2027 (in 24 days) | Online | $50,000 prizes | AI, ML, Kaggle |
+| [12 days of AI](https://12-days-of-ai.devpost.com) | Westwood AI Club | Jan 14, 2027 (in 25 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
+| [Syntax Summit](https://syntax-summit.devpost.com) | Student Organization | Jan 14, 2027 (in 25 days) | Online |  | DevOps, Machine Learning/AI, Robotic Process Automation |
+| [Code for Humanity](https://code-for-humanity.devpost.com) | nill | Jan 15, 2027 (in 26 days) | Online |  | Education, Machine Learning/AI, Web |
+| [Steel City Codes Healthcare Hackathon](https://scc-healthcare-hackathon.devpost.com) | Steel City Codes | Jan 15, 2027 (in 26 days) | Online |  | Beginner Friendly, Health, Machine Learning/AI |
+| [JordanSec CTF 2027](https://ctftime.org/event/3514) |  | Jan 15, 2027 (in 26 days) | Online |  | CTF, Security, Jeopardy |
+| [Entropy CTF](https://ctftime.org/event/3544) |  | Jan 16, 2027 (in 27 days) | Online |  | CTF, Security, Jeopardy |
+| [FrostByte](https://frost-byte.devpost.com) | Vraelis | Jan 17, 2027 (in 28 days) | Online | $1,000 prizes | Health, Machine Learning/AI, Social Good |
+| [Syntax Hacks 2026](https://syntax-hacks-2026.devpost.com) | Syntax Hacks Team | Jan 17, 2027 (in 28 days) | Online | $9,420 prizes | Open Ended |
+| [AI-Agentathon](https://ai-agentathon-32407.devpost.com) | Artificial Intelligence Society | Jan 18, 2027 (in 29 days) | Online | $375 prizes | Machine Learning/AI |
+| [ContextCon: Remember Everything](https://hackerearth.com/challenges/hackathon/contextcon-remember-everything) | Yugabyte (Meko) | Jan 18, 2027 (in 29 days) | Online | $10,000 prizes | AI agents, MCP, Solo OK |
+| [Cosmo Hacks 2026](https://cosmohacks.devpost.com) | Cosmo Hacks | Jan 18, 2027 (in 29 days) | Online | $600 prizes | Students, Community, Solo OK |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) | Google Quantum AI / Kaggle | Jan 20, 2027 (in 31 days) | Online | $150,000 prizes | Quantum, Algorithms, Kaggle |
+| [Innovation AI](https://innovation-ai.devpost.com) | Butt Networks | Jan 22, 2027 (in 33 days) | Online |  | Beginner Friendly, Mobile, Web |
+| [QUESTCON CTF 2027](https://ctftime.org/event/3545) |  | Jan 23, 2027 (in 34 days) | Online |  | CTF, Security, Jeopardy |
+| [unihacks](https://unihacks-youth.devpost.com) | VidOpt LLC | Jan 25, 2027 (in 36 days) | Online |  | Beginner Friendly, Education, Social Good |
+| [Rawstrix CTF 2027](https://ctftime.org/event/3530) |  | Jan 26, 2027 (in 37 days) | Online |  | CTF, Security, Jeopardy |
+| [Santa 2026 - The Elf Calculator](https://kaggle.com/competitions/santa-2026) | Kaggle | Jan 28, 2027 (in 39 days) | Online | $50,000 prizes | Algorithms, Optimization, Kaggle |
+| [HackDay 2027 - Qualifications](https://ctftime.org/event/3538) |  | Jan 29, 2027 (in 40 days) | Online |  | CTF, Security, Jeopardy |
+| [HACKRISE'26](https://hackrise-26.devpost.com) | Mulearn MBCCET  | Jan 31, 2027 (in 42 days) | Online |  | DevOps, Machine Learning/AI, Web |
+| [HackOut! 2027](https://hackout-branchout.devpost.com) | BranchOut! | Feb 01, 2027 (in 43 days) | Online | $3,000 prizes | High school, Online |
+| [Students in AI Build Challenge](https://students-in-ai-build-challenge.devpost.com) | Students in AI | Feb 01, 2027 (in 43 days) | Online |  | Beginner Friendly, Machine Learning/AI, Social Good |
+| [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com) | SunnyHacks | Feb 01, 2027 (in 43 days) | Online |  | Beginner Friendly, Machine Learning/AI, Productivity |
+| [Build with AI - PICO Space Program](https://pico-space-program.devpost.com) | XR Bootcamp GmbH / PICO | Feb 01, 2027 (in 43 days) | Online | $50,000 prizes | XR, Unity, AI |
+| [HackTitan](https://hacktitan.devpost.com) | IWU | Feb 04, 2027 (in 46 days) | Online | $10,000 prizes | Beginner Friendly, Databases, DevOps |
+| [BITSCTF 2027](https://ctftime.org/event/3533) |  | Feb 05, 2027 (in 47 days) | Online |  | CTF, Security, Jeopardy |
+| [AGENTRA 2K26](https://agentra-2k26.devpost.com) | Innovation Hacks | Feb 12, 2027 (in 54 days) | Online |  | Machine Learning/AI, Open Ended, Productivity |
+| [BurHacks - AI For The Little Things](https://burhacks.devpost.com) | BurHacks | Feb 12, 2027 (in 54 days) | Online | $2,000 prizes | AR/VR, Machine Learning/AI, Open Ended |
+| [AI for Human Impact](https://aiforhumanimpact.devpost.com) | NNEA (Stanford-affiliated student team) | Feb 13, 2027 (in 55 days) | Online | $10,200 prizes | AI, Health, Education |
+| [AI for Human Impact: A Global BASIS Hackathon](https://basisglobalhackathon.devpost.com) | BASIS Independent Silicon Valley | Feb 13, 2027 (in 55 days) | Online | $10,200 prizes | AI, High school, Teams |
+| [MedTech Innovators Challenge](https://medtech-innovators-challenge.devfolio.co) |  | Feb 14, 2027 (in 56 days) | Online |  | AI, HealthTech |
+| [Teens in AI Global Challenge 2027](https://teens-in-ai.devpost.com) | Teens in AI | Feb 15, 2027 (in 57 days) | Online |  | Databases, Web, Beginner Friendly |
+| [MEGA Hackathon 2027](https://megahackathon-27.devpost.com) | MegaHackathonLeague | Feb 21, 2027 (in 63 days) | Online |  | COVID-19, Health, Beginner Friendly |
+| [Launchly Project Sprint](https://launchlyapp.devpost.com) | Launchly | Feb 24, 2027 (in 66 days) | Online | $1,500 prizes | Beginner Friendly, Open Ended, Social Good |
+| [delete](https://lancerhacks-x-32289.devpost.com) | Build305 | Feb 28, 2027 (in 70 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
+| [JanHacks 2027](https://janhacks-2027.devpost.com) | JanHacks | Mar 01, 2027 (in 71 days) | Online |  | Beginner Friendly, Design, Open Ended |
+| [Generalist Gaming Agent](https://kaggle.com/competitions/generalist-gaming-agent) | GARC / Kaggle | Mar 01, 2027 (in 71 days) | Online | $50,000 prizes | AI, Agents, Games |
+| [WiCS Hackathon](https://wics-hackathon.devpost.com) | MLH | Mar 02, 2027 (in 72 days) | Online |  | Beginner Friendly, Design, Education |
+| [Nebius AI Builder Hackathon](https://nebiusaibuilderhackathon.devpost.com) | nebius | Mar 11, 2027 (in 81 days) | Online | $50,000 prizes | Machine Learning/AI, Beginner Friendly, Robotic Process Automation |
+| [Build Beyond Hackathon](https://build-beyond.devpost.com) | OSC | Mar 15, 2027 (in 85 days) | Online | $5,000 prizes | Beginner Friendly, Open Ended, Productivity |
+| [GNEC Hackathon 2027 Winter - Compete For UN-Affiliated/NGO Internships & Prizes](https://gnec-hackathon-2027-winter.devpost.com) | Global NGO Executive Committee | Mar 26, 2027 (in 96 days) | Online | $700 prizes | Beginner Friendly, Education, Social Good |
+| [MACHINE AGE](https://machineage.devpost.com) | Paramam | Mar 31, 2027 (in 101 days) | Online | $10,000 prizes | AI, Devpost, Long sprint |
+| [KeanUHackThis 2027](https://keauhackthis-2027.devpost.com) | Kean University | Apr 03, 2027 (in 104 days) | Online |  | Machine Learning/AI, Web |
+| [Knightlytics](https://knightlytics.devpost.com) | UCF | Apr 11, 2027 (in 112 days) | Online | $100 prizes | Beginner Friendly, Databases, Machine Learning/AI |
+| [PhysTech 2027: Physical Activity and Technology Hack Day](https://phystech2027.devpost.com) | Binnovative | Jun 26, 2027 (in 188 days) | Online |  | Beginner Friendly, Health, Open Ended |
+| [checkpoint 2 — build it better](https://checkpoint-2.devpost.com) | Checkpoint | Jul 11, 2027 (in 203 days) | Online |  | Beginner Friendly, Machine Learning/AI, Open Ended |
+| [Brewing Codes 4.0](https://brewing-codes-4-0.devpost.com) | HARD MODE | Mar 27, 2028 (in 463 days) | Online |  | Low/No Code, Machine Learning/AI, Web |
 | [evensonarisnord](https://evensonarisnord.devpost.com) | HoustonHacks2026 | Rolling | Online | $150 prizes | Communication, Databases |
 | [Larpathon](https://larpathon1.devpost.com) | Ronak Sarda | Rolling | Online | $500 prizes | Machine Learning/AI, Open Ended, Voice skills |
 | [PromptWarsXSyntaxSquad](https://promptwarsxsyntaxsquad.devpost.com) | syntaxsquad | Rolling | Online |  | Beginner Friendly, Machine Learning/AI, Web |
@@ -197,12 +192,12 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [PyCon DE & PyData 2027 financial aid](https://2027.pycon.de/financial-aid) | PyCon DE | Dec 27, 2026 (in 8 days) | On site, DE | Partly funded | Python, Travel grant, Germany |
-| [KubeCon + CloudNativeCon Europe 2027 scholarships](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/attend/scholarships-travel-funding) | CNCF / Linux Foundation | Jan 18, 2027 (in 30 days) | On site, ES | Fully funded | Conference, Travel grant, Cloud |
-| [FOSDEM 2027](https://fosdem.org/2027) | FOSDEM | Jan 30, 2027 (in 42 days) | On site, BE | Free | Open source, Conference, Europe |
-| [Heidelberg Laureate Forum 2027](https://heidelberg-laureate-forum.org) | Heidelberg Laureate Forum Foundation | Feb 11, 2027 (in 54 days) | On site, DE | Fully funded | Conference, Travel grant, AI |
-| [Heidelberg Laureate Forum 2027 (young researchers)](https://heidelberg-laureate-forum.org/faq) | Heidelberg Laureate Forum Foundation | Feb 11, 2027 (in 54 days) | On site, DE | Fully funded |  |
-| [PyCon US 2027 travel grants](https://us.pycon.org/2027/attend/travel-grants) | Python Software Foundation | Feb 20, 2027 (in 63 days) | On site, US | Partly funded | Travel grant, Python, Conference |
+| [PyCon DE & PyData 2027 financial aid](https://2027.pycon.de/financial-aid) | PyCon DE | Dec 27, 2026 (in 7 days) **(soon)** | On site, DE | Partly funded | Python, Travel grant, Germany |
+| [KubeCon + CloudNativeCon Europe 2027 scholarships](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/attend/scholarships-travel-funding) | CNCF / Linux Foundation | Jan 18, 2027 (in 29 days) | On site, ES | Fully funded | Conference, Travel grant, Cloud |
+| [FOSDEM 2027](https://fosdem.org/2027) | FOSDEM | Jan 30, 2027 (in 41 days) | On site, BE | Free | Open source, Conference, Europe |
+| [Heidelberg Laureate Forum 2027](https://heidelberg-laureate-forum.org) | Heidelberg Laureate Forum Foundation | Feb 11, 2027 (in 53 days) | On site, DE | Fully funded | Conference, Travel grant, AI |
+| [Heidelberg Laureate Forum 2027 (young researchers)](https://heidelberg-laureate-forum.org/faq) | Heidelberg Laureate Forum Foundation | Feb 11, 2027 (in 53 days) | On site, DE | Fully funded |  |
+| [PyCon US 2027 travel grants](https://us.pycon.org/2027/attend/travel-grants) | Python Software Foundation | Feb 20, 2027 (in 62 days) | On site, US | Partly funded | Travel grant, Python, Conference |
 | [Black Hat Asia 2027](https://blackhat.com/asia/registration.html) | Black Hat | Rolling | On site, SG | Partly funded | Security, Student pass, Singapore |
 | [DjangoCon US 2027 Opportunity Grants](https://2027.djangocon.us/opportunity-grants) | DEFNA | Rolling | On site, US | Partly funded | Django, Python, Travel grant |
 | [FOSDEM 2027](https://fosdem.org/2027/news/fosdem-2027-dates) | FOSDEM | Rolling | On site, BE | Free | Open source, Free entry, Belgium |
@@ -215,9 +210,9 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | TryHackMe | Dec 24, 2026 (in 5 days) **(soon)** | Online | Free | Security, CTF, Pentest |
-| [BlueDot Technical AI Safety course](https://bluedot.org) | BlueDot Impact | Dec 27, 2026 (in 8 days) | Online | Free | AI, AI safety, Online |
-| [Neuromatch Academy 2027: Deep Learning](https://neuromatch.io/courses) | Neuromatch | Mar 17, 2027 (in 88 days) | Online | Partly funded | Machine Learning, Online, Summer |
+| [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) | TryHackMe | Dec 24, 2026 (in 4 days) **(soon)** | Online | Free | Security, CTF, Pentest |
+| [BlueDot Technical AI Safety course](https://bluedot.org) | BlueDot Impact | Dec 27, 2026 (in 7 days) **(soon)** | Online | Free | AI, AI safety, Online |
+| [Neuromatch Academy 2027: Deep Learning](https://neuromatch.io/courses) | Neuromatch | Mar 17, 2027 (in 87 days) | Online | Partly funded | Machine Learning, Online, Summer |
 | [42 Abu Dhabi](https://42abudhabi.ae/how-to-apply) | 42 Abu Dhabi | Rolling | On site, AE | Free | Bootcamp, Abroad, Free |
 | [Hacker101](https://hacker101.com) | HackerOne | Rolling | Online | Free | Security, CTF, Bug bounty |
 | [Hacker101 and HackerOne bug bounties](https://hackerone.com/hackers/how-to-start-hacking) | HackerOne | Rolling | Online | Free | Security, Bug bounty, AppSec |
@@ -285,7 +280,6 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 | [Software Engineer - Backend (contract)](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-backend-global-remote-contract) | Xperteez Technology | Rolling | Online | Free | Backend, Part-time, Winter |
 | [Software Engineer - Python and K8s](https://job-boards.greenhouse.io/canonical/jobs/3752633) | Canonical | Rolling | Online | Free | Remote, Python, Kubernetes |
 | [Technical Support Engineer](https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7) | PostHog | Rolling | Online | Free | Remote, Support, Full-stack |
-| [Ubuntu Security Engineer](https://canonical.com/careers) | Canonical | Rolling | Online | Free |  |
 | [Ubuntu Security Engineer](https://job-boards.greenhouse.io/canonical/jobs/2925180) | Canonical | Rolling | Online | Free | Security, Remote, AppSec |
 | [Web Engineer - JS, TS, Flutter](https://job-boards.greenhouse.io/canonical/jobs/5150422) | Canonical | Rolling | Online | Free | TypeScript, React, Remote |
 
@@ -293,9 +287,13 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 
 | Name | Organizer | Deadline | Where | Funding | Tags |
 |---|---|---|---|---|---|
-| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://devpost.com/submit-to/31571-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026) | Cloud9 / JetBrains / Devpost | Jan 12, 2027 (in 24 days) | Online | Free |  |
-| [Optiver Career Kickstarter - Tech 2027](https://optiver.com/join-us/jobs/technology/amsterdam/career-kickstarter-tech-2) | Optiver | Feb 07, 2027 (in 50 days) | On site, NL | Fully funded | Trading, Fintech, Netherlands |
-| [Microsoft Imagine Cup 2027](https://imaginecup.microsoft.com) | Microsoft for Startups | Feb 28, 2027 (in 71 days) | Hybrid, Global | Free |  |
+| [Codegeist 2026 (Atlassian Forge hackathon)](https://codegeist2026.devpost.com) | Devpost | Dec 22, 2026 (in 2 days) **(soon)** | Online | $120,000 prizes | Machine Learning/AI, Enterprise, Productivity |
+| [HackTheFashion Global'26](https://devpost.com/submit-to/32230-hackthefashion-global-26) | Devpost | Dec 31, 2026 (in 11 days) | Online | Free |  |
+| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://cloud9.devpost.com) | Devpost | Jan 12, 2027 (in 23 days) | Online | $25,000 prizes | Databases, Gaming, Machine Learning/AI |
+| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://devpost.com/submit-to/31571-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026) | Cloud9 / JetBrains / Devpost | Jan 12, 2027 (in 23 days) | Online | Free |  |
+| [Optiver Career Kickstarter - Tech 2027](https://optiver.com/join-us/jobs/technology/amsterdam/career-kickstarter-tech-2) | Optiver | Feb 07, 2027 (in 49 days) | On site, NL | Fully funded | Trading, Fintech, Netherlands |
+| [Microsoft Imagine Cup 2027](https://imaginecup.microsoft.com) | Microsoft for Startups | Feb 28, 2027 (in 70 days) | Hybrid, Global | Free |  |
+| [AI in Finance: Investing & Financial Decisions](https://devpost.com/hackathons) | Devpost | Rolling | Online | Free |  |
 | [AI in Finance: Investing & Financial Decisions hackathon](https://devpost.com/hackathons?search=AI+in+Finance) | Devpost | Rolling | Online | Free |  |
 | [Bugcrowd bug bounty programs](https://bugcrowd.com/hackers) | Bugcrowd | Rolling | Online | Free | Security, Bug bounty, Pentest |
 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://devpost.com/hackathons?search=Cloud9+JetBrains) | Devpost | Rolling | Online | Free |  |
@@ -306,7 +304,6 @@ Free and funded hackathons, CTFs, fellowships, internships, summer schools and r
 | [Numerai tournament](https://numer.ai/tournament) | Numerai | Rolling | Online | Free | Trading, Quant, Crypto |
 | [Numerai Tournament](https://numer.ai) | Numerai | Rolling | Online | Free | Trading, Quant, Machine Learning |
 | [Reddit's Game of the Day Hackathon](https://devpost.com/hackathons?search=Reddit+Game+of+the+Day) | Devpost | Rolling | Online | Free |  |
-| [Reddit's Game of the Day Hackathon](https://devpost.com/hackathons) | Devpost | Rolling | Online | Free |  |
 | [Standoff 365 Bug Bounty](https://bugbounty.standoff365.com) | Positive Technologies | Rolling | Online | Free | Security, Bug bounty, Pentest |
 | [WorldQuant BRAIN International Quant Championship 2027](https://worldquant.com/brain/iqc) | WorldQuant | Rolling | Online | Free | Trading, Quant, Competition |
 
