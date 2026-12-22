@@ -1,5 +1,19 @@
 [
   {
+    "kind": "hackathon",
+    "title": "Dark Factory Hackathon",
+    "org": null,
+    "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-22T17:00:00+00:00",
+    "funding": null,
+    "prize_usd": 3500,
+    "themes": [
+      "AI"
+    ]
+  },
+  {
     "kind": "other",
     "title": "Codegeist 2026 (Atlassian Forge hackathon)",
     "org": "Devpost",
@@ -111,6 +125,22 @@
       "CTF",
       "Security",
       "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "CiV Advent Mini-CTF Week",
+    "org": "CiV",
+    "url": "https://civ-advent-mini-ctf-week.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-26T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 10,
+    "themes": [
+      "Beginner Friendly",
+      "Cybersecurity",
+      "Low/No Code"
     ]
   },
   {
@@ -586,6 +616,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "HackTheCure",
+    "org": "HackTheCure",
+    "url": "https://hackthecure.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-02T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Health",
+      "Social Good"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "InnovArt 2027: Art and Technology Hack Day",
     "org": "Binnovative",
     "url": "https://innovart2027.devpost.com",
@@ -904,6 +950,20 @@
     "prize_usd": null,
     "themes": [
       "Fintech"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "NYSE Wired Physical AI Hackathon",
+    "org": null,
+    "url": "https://starfieldlabs.ai/ai-hackathons/nyse-wired-physical-ai-hackathon",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-12T17:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI"
     ]
   },
   {
@@ -1387,6 +1447,20 @@
   },
   {
     "kind": "hackathon",
+    "title": "Ultimate AI Game Hackathon",
+    "org": null,
+    "url": "https://starfieldlabs.ai/ai-hackathons/ultimate-ai-game-hackathon",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-31T22:59:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "HackOut! 2027",
     "org": "BranchOut!",
     "url": "https://hackout-branchout.devpost.com",
@@ -1398,6 +1472,22 @@
     "themes": [
       "High school",
       "Online"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Larpable Pitch Competition",
+    "org": "Larpable",
+    "url": "https://larpable-pitch-competition.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-01T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 150,
+    "themes": [
+      "Beginner Friendly",
+      "Low/No Code",
+      "Open Ended"
     ]
   },
   {
@@ -1512,6 +1602,20 @@
       "Free pass",
       "Conference",
       "Spain"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "GoodWork Hackathon",
+    "org": null,
+    "url": "https://cerebralvalley.ai/e/goodwork-hackathon",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-06T07:14:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI"
     ]
   },
   {
@@ -1945,6 +2049,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "Health Hacks",
+    "org": "Independent Student Organizer",
+    "url": "https://medx-hacks.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-06-17T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Health",
+      "Machine Learning/AI",
+      "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "PhysTech 2027: Physical Activity and Technology Hack Day",
     "org": "Binnovative",
     "url": "https://phystech2027.devpost.com",
@@ -1990,6 +2110,22 @@
       "Summer",
       "Switzerland",
       "Internship"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "United Hacks V10",
+    "org": "Hack United",
+    "url": "https://unitedhacksv10.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2028-01-09T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 1,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Open Ended"
     ]
   },
   {
@@ -2170,22 +2306,6 @@
   {
     "kind": "job",
     "title": "Application Security Engineer",
-    "org": "Remote.com",
-    "url": "https://job-boards.greenhouse.io/remotecom/jobs/6293654003",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "AppSec",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Application Security Engineer",
     "org": "Bjak",
     "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
     "mode": "online",
@@ -2197,6 +2317,22 @@
       "Security",
       "AppSec",
       "Fintech",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Application Security Engineer",
+    "org": "Remote.com",
+    "url": "https://job-boards.greenhouse.io/remotecom/jobs/6293654003",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
       "Remote"
     ]
   },
@@ -2798,6 +2934,18 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2810,18 +2958,6 @@
       "Remote",
       "Stipend"
     ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
   },
   {
     "kind": "job",
@@ -3094,23 +3230,6 @@
   {
     "kind": "job",
     "title": "Junior Full-Stack Developer",
-    "org": "Appetiser Apps",
-    "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Full-stack",
-      "Junior",
-      "Mobile",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Full-Stack Developer",
     "org": "HackerNoon",
     "url": "https://careers.hackernoon.com/junior-full-stack-developer",
     "mode": "online",
@@ -3124,6 +3243,23 @@
       "Next.js",
       "Remote",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Full-Stack Developer",
+    "org": "Appetiser Apps",
+    "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Full-stack",
+      "Junior",
+      "Mobile",
+      "Remote"
     ]
   },
   {
@@ -3215,23 +3351,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Backend",
-      "Python",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
     "mode": "online",
     "location_country": "GB",
@@ -3243,6 +3362,23 @@
       "Linux",
       "Python",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Python",
+      "Linux",
+      "Remote"
     ]
   },
   {
