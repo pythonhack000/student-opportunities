@@ -1,36 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "Dark Factory Hackathon",
-    "org": null,
-    "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-22T17:00:00+00:00",
-    "funding": null,
-    "prize_usd": 3500,
-    "themes": [
-      "AI"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "Codegeist 2026 (Atlassian Forge hackathon)",
-    "org": "Devpost",
-    "url": "https://codegeist2026.devpost.com",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2026-12-22T20:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 120000,
-    "themes": [
-      "Machine Learning/AI",
-      "Enterprise",
-      "Productivity"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Inceptrix 3.0",
     "org": "Tech Council - Jain Univeristy",
     "url": "https://inceptrix-hackathon.devpost.com",
@@ -553,22 +523,6 @@
     ]
   },
   {
-    "kind": "hackathon",
-    "title": "HackTheFashion Global'26",
-    "org": "HackTheFashion",
-    "url": "https://hackthefashion-global-26.devpost.com",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2026-12-31T05:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 10000,
-    "themes": [
-      "Online",
-      "Hackathon",
-      "Fashion"
-    ]
-  },
-  {
     "kind": "other",
     "title": "HackTheFashion Global'26",
     "org": "Devpost",
@@ -920,22 +874,6 @@
       "Fully funded",
       "USA",
       "Security"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-    "org": "Devpost",
-    "url": "https://cloud9.devpost.com",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2027-01-12T00:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 25000,
-    "themes": [
-      "Databases",
-      "Gaming",
-      "Machine Learning/AI"
     ]
   },
   {
@@ -1541,22 +1479,6 @@
   },
   {
     "kind": "hackathon",
-    "title": "Build with AI - PICO Space Program",
-    "org": "XR Bootcamp GmbH / PICO",
-    "url": "https://pico-space-program.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2027-02-01T20:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 50000,
-    "themes": [
-      "XR",
-      "Unity",
-      "AI"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "HackTitan",
     "org": "IWU",
     "url": "https://hacktitan.devpost.com",
@@ -1585,6 +1507,22 @@
       "CTF",
       "Security",
       "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "B3alth Cyber Warfare 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3560",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-05T19:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Attack-Defense"
     ]
   },
   {
@@ -1920,22 +1858,6 @@
   },
   {
     "kind": "hackathon",
-    "title": "Nebius AI Builder Hackathon",
-    "org": "nebius",
-    "url": "https://nebiusaibuilderhackathon.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2027-03-11T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 50000,
-    "themes": [
-      "Machine Learning/AI",
-      "Beginner Friendly",
-      "Robotic Process Automation"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "Build Beyond Hackathon",
     "org": "OSC",
     "url": "https://build-beyond.devpost.com",
@@ -1984,23 +1906,6 @@
     ]
   },
   {
-    "kind": "internship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/timeline",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2027-03-30T18:00:00+00:00",
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Summer",
-      "Remote",
-      "Open source",
-      "Stipend"
-    ]
-  },
-  {
     "kind": "hackathon",
     "title": "MACHINE AGE",
     "org": "Paramam",
@@ -2029,6 +1934,22 @@
     "themes": [
       "Machine Learning/AI",
       "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "SourceHacks V2",
+    "org": "SourceHacks",
+    "url": "https://sourcehacksv2.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-04-10T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 100,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Social Good"
     ]
   },
   {
@@ -2290,9 +2211,9 @@
     "kind": "job",
     "title": "Application Security Engineer",
     "org": "Bjak",
-    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
+    "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
     "mode": "online",
-    "location_country": "MY",
+    "location_country": null,
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
@@ -2307,9 +2228,9 @@
     "kind": "job",
     "title": "Application Security Engineer",
     "org": "Bjak",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
+    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
     "mode": "online",
-    "location_country": null,
+    "location_country": "MY",
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
@@ -2934,18 +2855,6 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2958,6 +2867,18 @@
       "Remote",
       "Stipend"
     ]
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
   },
   {
     "kind": "job",
@@ -3030,6 +2951,22 @@
     "kind": "other",
     "title": "HackerOne bug bounty programs",
     "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
     "url": "https://hackerone.com/opportunities/all",
     "mode": "online",
     "location_country": null,
@@ -3041,22 +2978,6 @@
       "Bug bounty",
       "AppSec",
       "Remote"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "HackerOne bug bounty programs",
-    "org": "HackerOne",
-    "url": "https://hackerone.com/hackers",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Bug bounty",
-      "AppSec"
     ]
   },
   {
@@ -3230,6 +3151,23 @@
   {
     "kind": "job",
     "title": "Junior Full-Stack Developer",
+    "org": "Appetiser Apps",
+    "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Full-stack",
+      "Junior",
+      "Mobile",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Full-Stack Developer",
     "org": "HackerNoon",
     "url": "https://careers.hackernoon.com/junior-full-stack-developer",
     "mode": "online",
@@ -3243,23 +3181,6 @@
       "Next.js",
       "Remote",
       "Junior"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Full-Stack Developer",
-    "org": "Appetiser Apps",
-    "url": "https://himalayas.app/companies/appetiser-apps/jobs/junior-full-stack-developer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Full-stack",
-      "Junior",
-      "Mobile",
-      "Remote"
     ]
   },
   {
@@ -3469,23 +3390,6 @@
     "kind": "job",
     "title": "Linux Cryptography and Security Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Cryptography",
-      "Remote",
-      "Linux"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Linux Cryptography and Security Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/linux-cryptography-and-security-engineer",
     "mode": "online",
     "location_country": null,
@@ -3497,6 +3401,23 @@
       "Cryptography",
       "Linux",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Linux Cryptography and Security Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/4717512",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Cryptography",
+      "Remote",
+      "Linux"
     ]
   },
   {
@@ -3598,23 +3519,6 @@
       "Full-stack",
       "Node",
       "Remote"
-    ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "MLH Fellowship (Software Engineering track)",
-    "org": "Major League Hacking",
-    "url": "https://fellowship.mlh.com",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Open source",
-      "Stipend",
-      "Fellowship"
     ]
   },
   {
@@ -4207,22 +4111,6 @@
     "kind": "job",
     "title": "Security Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Remote",
-      "Linux"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Security Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/security-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -4234,6 +4122,22 @@
       "Linux",
       "Python",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Security Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Remote",
+      "Linux"
     ]
   },
   {
