@@ -1,21 +1,5 @@
 [
   {
-    "kind": "hackathon",
-    "title": "Inceptrix 3.0",
-    "org": "Tech Council - Jain Univeristy",
-    "url": "https://inceptrix-hackathon.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-24T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Web"
-    ]
-  },
-  {
     "kind": "course",
     "title": "Advent of Cyber 2026",
     "org": "TryHackMe",
@@ -1157,6 +1141,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "Neighborhood Hacks: Accessibility Challenge 2027",
+    "org": "Neighborhood Hacks",
+    "url": "https://neighborhood-hacks-access-27.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-19T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Social Good"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Google Quantum AI - Verifiable Quantum Circuit Compilation",
     "org": "Google Quantum AI / Kaggle",
     "url": "https://kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
@@ -1858,6 +1858,20 @@
   },
   {
     "kind": "hackathon",
+    "title": "Veritas AI International High School Hackathon",
+    "org": null,
+    "url": "https://highschoolhackathon.org",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-03-15T03:59:00+00:00",
+    "funding": null,
+    "prize_usd": 75000,
+    "themes": [
+      "AI"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Build Beyond Hackathon",
     "org": "OSC",
     "url": "https://build-beyond.devpost.com",
@@ -2211,9 +2225,9 @@
     "kind": "job",
     "title": "Application Security Engineer",
     "org": "Bjak",
-    "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
+    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
     "mode": "online",
-    "location_country": null,
+    "location_country": "MY",
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
@@ -2228,9 +2242,9 @@
     "kind": "job",
     "title": "Application Security Engineer",
     "org": "Bjak",
-    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
+    "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
     "mode": "online",
-    "location_country": "MY",
+    "location_country": null,
     "apply_deadline": null,
     "funding": "free",
     "prize_usd": null,
@@ -2855,6 +2869,18 @@
     "kind": "fellowship",
     "title": "Google Summer of Code 2027",
     "org": "Google",
+    "url": "https://developers.google.com/open-source/gsoc/faq",
+    "mode": "online",
+    "location_country": "Remote",
+    "apply_deadline": null,
+    "funding": "fully_funded",
+    "prize_usd": null,
+    "themes": null
+  },
+  {
+    "kind": "fellowship",
+    "title": "Google Summer of Code 2027",
+    "org": "Google",
     "url": "https://summerofcode.withgoogle.com",
     "mode": "online",
     "location_country": "US",
@@ -2867,18 +2893,6 @@
       "Remote",
       "Stipend"
     ]
-  },
-  {
-    "kind": "fellowship",
-    "title": "Google Summer of Code 2027",
-    "org": "Google",
-    "url": "https://developers.google.com/open-source/gsoc/faq",
-    "mode": "online",
-    "location_country": "Remote",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": null
   },
   {
     "kind": "job",
@@ -3272,23 +3286,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Linux",
-      "Python",
-      "Junior"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -3300,6 +3297,23 @@
       "Python",
       "Linux",
       "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Remote",
+      "Linux",
+      "Python",
+      "Junior"
     ]
   },
   {
@@ -4458,6 +4472,21 @@
       "Frontend",
       "Russia",
       "Big tech"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Water Supply and Sanitation Hackathon",
+    "org": "Ministry of Energy and Water Resources of Tajikistan, World Bank WSIP-1",
+    "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P177325",
+    "mode": null,
+    "location_country": "Tajikistan",
+    "apply_deadline": null,
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "water",
+      "sanitation"
     ]
   },
   {
