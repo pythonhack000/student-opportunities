@@ -1,35 +1,18 @@
 [
   {
-    "kind": "course",
-    "title": "Advent of Cyber 2026",
-    "org": "TryHackMe",
-    "url": "https://tryhackme.com/adventofcyber26",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-24T16:00:00+00:00",
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "CTF",
-      "Pentest",
-      "Winter"
-    ]
-  },
-  {
     "kind": "hackathon",
-    "title": "Operacion Carbon 2026",
+    "title": "RE:UN10N CTF - Expedition Version",
     "org": null,
-    "url": "https://ctftime.org/event/3540",
+    "url": "https://ctftime.org/event/3554",
     "mode": "online",
     "location_country": null,
-    "apply_deadline": "2026-12-25T08:00:00+00:00",
+    "apply_deadline": "2026-12-25T13:00:00+00:00",
     "funding": null,
     "prize_usd": null,
     "themes": [
       "CTF",
       "Security",
-      "Jeopardy"
+      "Hack quest"
     ]
   },
   {
@@ -507,6 +490,22 @@
     ]
   },
   {
+    "kind": "hackathon",
+    "title": "Huawei ICT Competition 2026-2027, Innovation Competition",
+    "org": "Huawei",
+    "url": "https://e.huawei.com/en/documents/others/97a7871692ee4dfaa974cc326fbcd67f",
+    "mode": "hybrid",
+    "location_country": null,
+    "apply_deadline": "2026-12-31T15:59:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "AI agents",
+      "ICT",
+      "students"
+    ]
+  },
+  {
     "kind": "other",
     "title": "HackTheFashion Global'26",
     "org": "Devpost",
@@ -598,6 +597,39 @@
       "CTF",
       "Security",
       "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "VentureForge: Winter Break Startup Challenge",
+    "org": "GlobalInnovationLeague",
+    "url": "https://ventureforge.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-03T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Low/No Code",
+      "Social Good"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "NeurIPS 2026 Smart Buildings Competition",
+    "org": "Kaggle",
+    "url": "https://kaggle.com/competitions/neurips-2026-smart-buildings",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-03T23:59:00+00:00",
+    "funding": null,
+    "prize_usd": 40000,
+    "themes": [
+      "HVAC",
+      "control",
+      "energy",
+      "ML"
     ]
   },
   {
@@ -1148,11 +1180,42 @@
     "location_country": null,
     "apply_deadline": "2027-01-19T05:00:00+00:00",
     "funding": null,
-    "prize_usd": null,
+    "prize_usd": 10940,
     "themes": [
       "Beginner Friendly",
       "Machine Learning/AI",
       "Social Good"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "KnightCTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3562",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-20T15:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "AWS Partnerships re:Imagined - Agents and Automations Hackathon",
+    "org": "Amazon",
+    "url": "https://awspartnerautomation.devpost.com",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": "2027-01-20T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": 40000,
+    "themes": [
+      "AI",
+      "Enterprise"
     ]
   },
   {
@@ -1495,6 +1558,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "Playzy Games Hackathon",
+    "org": "Playzy",
+    "url": "https://playzy-games-hackathon.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-04T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Gaming",
+      "Web"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "BITSCTF 2027",
     "org": null,
     "url": "https://ctftime.org/event/3533",
@@ -1714,6 +1793,38 @@
     ]
   },
   {
+    "kind": "internship",
+    "title": "LFX Mentorship (CNCF), 2027 Term 1",
+    "org": "Linux Foundation / CNCF",
+    "url": "https://github.com/cncf/mentoring/issues/2060",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-16T23:59:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "open source",
+      "cloud native",
+      "mentorship"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "LA CTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3515",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-20T02:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
     "kind": "conference",
     "title": "PyCon US 2027 Travel Grants",
     "org": "Python Software Foundation",
@@ -1796,16 +1907,51 @@
     ]
   },
   {
-    "kind": "other",
+    "kind": "hackathon",
+    "title": "Hult Prize 2027",
+    "org": "Hult Prize Foundation",
+    "url": "https://hultprize.org/apply-now",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-28T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": 1000000,
+    "themes": [
+      "Startups",
+      "Social impact"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Microsoft Imagine Cup 2027",
-    "org": "Microsoft for Startups",
+    "org": "Microsoft",
     "url": "https://imaginecup.microsoft.com",
-    "mode": "hybrid",
+    "mode": "online",
     "location_country": "Global",
     "apply_deadline": "2027-02-28T23:59:00+00:00",
     "funding": "free",
-    "prize_usd": null,
-    "themes": null
+    "prize_usd": 250000,
+    "themes": [
+      "AI",
+      "Startups",
+      "Azure"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "PetFinder.my - AI Fur Good",
+    "org": "PetFinder.my / Kaggle",
+    "url": "https://kaggle.com/competitions/petfinder-ai-fur-good",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-28T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": 50000,
+    "themes": [
+      "AI",
+      "Web",
+      "Social good"
+    ]
   },
   {
     "kind": "hackathon",
@@ -1821,6 +1967,22 @@
       "Beginner Friendly",
       "Design",
       "Open Ended"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Swift Student Challenge 2027",
+    "org": "Apple",
+    "url": "https://developer.apple.com/swift-student-challenge",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-03-01T07:59:00+00:00",
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Swift",
+      "Apps",
+      "Students"
     ]
   },
   {
@@ -1901,6 +2063,21 @@
       "Online",
       "Summer",
       "Course"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Breast Cancer Progression Prediction",
+    "org": "Novartis / Kaggle",
+    "url": "https://kaggle.com/competitions/novartis-breastcancer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-03-18T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": 50000,
+    "themes": [
+      "Machine learning",
+      "Health"
     ]
   },
   {
@@ -2028,6 +2205,21 @@
       "Beginner Friendly",
       "Machine Learning/AI",
       "Open Ended"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Squares in Squares",
+    "org": "Kaggle",
+    "url": "https://kaggle.com/competitions/squares-in-squares",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-07-18T23:59:00+00:00",
+    "funding": "free",
+    "prize_usd": 50000,
+    "themes": [
+      "Optimization",
+      "Math"
     ]
   },
   {
@@ -2225,23 +2417,6 @@
     "kind": "job",
     "title": "Application Security Engineer",
     "org": "Bjak",
-    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
-    "mode": "online",
-    "location_country": "MY",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "AppSec",
-      "Fintech",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Application Security Engineer",
-    "org": "Bjak",
     "url": "https://jobs.ashbyhq.com/bjakcareer/b25dfd2e-b875-4a5a-8c33-77e522cb0d2f",
     "mode": "online",
     "location_country": null,
@@ -2268,6 +2443,23 @@
     "themes": [
       "Security",
       "AppSec",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Application Security Engineer",
+    "org": "Bjak",
+    "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
+    "mode": "online",
+    "location_country": "MY",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
+      "Fintech",
       "Remote"
     ]
   },
@@ -2336,6 +2528,21 @@
       "Linux",
       "Support",
       "Junior"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "AWS Activate",
+    "org": "Amazon",
+    "url": "https://aws.amazon.com/startups/credits",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 1000,
+    "themes": [
+      "Cloud credits",
+      "Startups"
     ]
   },
   {
@@ -2560,6 +2767,36 @@
     ]
   },
   {
+    "kind": "credits",
+    "title": "Claude Campus Program",
+    "org": "Anthropic",
+    "url": "https://claude.com/programs/campus",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Claude",
+      "Students"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "Claude for Open Source",
+    "org": "Anthropic",
+    "url": "https://claude.com/contact-sales/claude-for-oss",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Claude",
+      "Open source"
+    ]
+  },
+  {
     "kind": "other",
     "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
     "org": "Devpost",
@@ -2570,6 +2807,51 @@
     "funding": "free",
     "prize_usd": null,
     "themes": null
+  },
+  {
+    "kind": "credits",
+    "title": "Cloudflare for Startups",
+    "org": "Cloudflare",
+    "url": "https://cloudflare.com/forstartups",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 10000,
+    "themes": [
+      "Cloud credits",
+      "Startups"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "Codex for Open Source",
+    "org": "OpenAI",
+    "url": "https://developers.openai.com/community/codex-for-oss",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "ChatGPT Pro",
+      "Open source"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "Codex Open Source Fund",
+    "org": "OpenAI",
+    "url": "https://openai.com/form/codex-open-source-fund",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 25000,
+    "themes": [
+      "API credits",
+      "Open source"
+    ]
   },
   {
     "kind": "internship",
@@ -2690,6 +2972,21 @@
     ]
   },
   {
+    "kind": "credits",
+    "title": "ElevenLabs Startup Grants",
+    "org": "ElevenLabs",
+    "url": "https://elevenlabs.io/startup-grants",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Voice AI",
+      "Startups"
+    ]
+  },
+  {
     "kind": "hackathon",
     "title": "evensonarisnord",
     "org": "HoustonHacks2026",
@@ -2702,6 +2999,21 @@
     "themes": [
       "Communication",
       "Databases"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "External Researcher Access Program",
+    "org": "Anthropic",
+    "url": "https://support.claude.com/en/articles/9125743",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 1000,
+    "themes": [
+      "API credits",
+      "AI safety"
     ]
   },
   {
@@ -2854,6 +3166,21 @@
     ]
   },
   {
+    "kind": "credits",
+    "title": "GitHub Student Developer Pack",
+    "org": "GitHub",
+    "url": "https://education.github.com/pack",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Students",
+      "Tools"
+    ]
+  },
+  {
     "kind": "fellowship",
     "title": "Global UGRAD",
     "org": "World Learning / US State Dept",
@@ -2864,6 +3191,21 @@
     "funding": "fully_funded",
     "prize_usd": null,
     "themes": null
+  },
+  {
+    "kind": "credits",
+    "title": "Google for Startups Cloud Program",
+    "org": "Google",
+    "url": "https://cloud.google.com/startup",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 2000,
+    "themes": [
+      "Cloud credits",
+      "Startups"
+    ]
   },
   {
     "kind": "fellowship",
@@ -2965,22 +3307,6 @@
     "kind": "other",
     "title": "HackerOne bug bounty programs",
     "org": "HackerOne",
-    "url": "https://hackerone.com/hackers",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Bug bounty",
-      "AppSec"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "HackerOne bug bounty programs",
-    "org": "HackerOne",
     "url": "https://hackerone.com/opportunities/all",
     "mode": "online",
     "location_country": null,
@@ -2992,6 +3318,22 @@
       "Bug bounty",
       "AppSec",
       "Remote"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
     ]
   },
   {
@@ -3352,6 +3694,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "L'Oréal Brandstorm 2027",
+    "org": "L'Oréal",
+    "url": "https://brandstorm.loreal.com/en",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "AI",
+      "Beauty",
+      "Students"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Larpathon",
     "org": "Ronak Sarda",
     "url": "https://larpathon1.devpost.com",
@@ -3373,23 +3731,6 @@
     "url": "https://mentorship.linuxfoundation.org",
     "mode": "online",
     "location_country": "US",
-    "apply_deadline": null,
-    "funding": "fully_funded",
-    "prize_usd": null,
-    "themes": [
-      "Remote",
-      "Open source",
-      "Cloud",
-      "Stipend"
-    ]
-  },
-  {
-    "kind": "internship",
-    "title": "LFX Mentorship 2027 Term 1",
-    "org": "Linux Foundation",
-    "url": "https://mentorship.lfx.linuxfoundation.org",
-    "mode": "online",
-    "location_country": null,
     "apply_deadline": null,
     "funding": "fully_funded",
     "prize_usd": null,
@@ -3500,6 +3841,21 @@
       "AI",
       "ML",
       "Abroad"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "Microsoft for Startups",
+    "org": "Microsoft",
+    "url": "https://microsoft.com/startups",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 150000,
+    "themes": [
+      "Azure credits",
+      "Startups"
     ]
   },
   {
@@ -3652,6 +4008,21 @@
       "Quant",
       "ML",
       "Crypto"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "NVIDIA Inception",
+    "org": "NVIDIA",
+    "url": "https://nvidia.com/en-us/startups",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Startups",
+      "GPU"
     ]
   },
   {
@@ -4073,6 +4444,21 @@
     ]
   },
   {
+    "kind": "credits",
+    "title": "Researcher Access Program",
+    "org": "OpenAI",
+    "url": "https://grants.openai.com/prog/openai_researcher_access_program",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": 1000,
+    "themes": [
+      "API credits",
+      "Research"
+    ]
+  },
+  {
     "kind": "internship",
     "title": "SafeBoard Global internship",
     "org": "Kaspersky",
@@ -4125,6 +4511,22 @@
     "kind": "job",
     "title": "Security Software Engineer",
     "org": "Canonical",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
+    "mode": "online",
+    "location_country": "GB",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Remote",
+      "Linux"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Security Software Engineer",
+    "org": "Canonical",
     "url": "https://himalayas.app/companies/canonical/jobs/security-software-engineer",
     "mode": "online",
     "location_country": null,
@@ -4136,22 +4538,6 @@
       "Linux",
       "Python",
       "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Security Software Engineer",
-    "org": "Canonical",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/5146620",
-    "mode": "online",
-    "location_country": "GB",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Remote",
-      "Linux"
     ]
   },
   {
@@ -4405,6 +4791,21 @@
       "Remote",
       "Support",
       "Full-stack"
+    ]
+  },
+  {
+    "kind": "credits",
+    "title": "TPU Research Cloud",
+    "org": "Google",
+    "url": "https://sites.research.google/trc/about",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "TPU",
+      "Research"
     ]
   },
   {
