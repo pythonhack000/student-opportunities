@@ -1,182 +1,6 @@
 [
   {
     "kind": "hackathon",
-    "title": "RE:UN10N CTF - Expedition Version",
-    "org": null,
-    "url": "https://ctftime.org/event/3554",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-25T13:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "CTF",
-      "Security",
-      "Hack quest"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "idktheCTF 2026",
-    "org": "idktheflag",
-    "url": "https://ctftime.org/event/3429",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": "2026-12-26T01:00:00+00:00",
-    "funding": "free",
-    "prize_usd": 0,
-    "themes": [
-      "Security",
-      "CTF",
-      "Jeopardy",
-      "Online"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "BioDiscovery: Exploring the Science of Life",
-    "org": "GlobalInnovationLeague",
-    "url": "https://biodiscovery.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "COVID-19",
-      "Education"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "BYPASS CTF 2026–27 Qualifiers",
-    "org": null,
-    "url": "https://ctftime.org/event/3548",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "CTF",
-      "Security",
-      "Jeopardy"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "CiV Advent Mini-CTF Week",
-    "org": "CiV",
-    "url": "https://civ-advent-mini-ctf-week.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": 10,
-    "themes": [
-      "Beginner Friendly",
-      "Cybersecurity",
-      "Low/No Code"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Computational Science Challenge",
-    "org": "GlobalInnovationLeague",
-    "url": "https://computational-science.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Low/No Code"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Future Materials",
-    "org": "GlobalInnovationLeague",
-    "url": "https://future-materials.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Design",
-      "DevOps"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "GenHacks",
-    "org": "Shail & Sharaf",
-    "url": "https://genhacks-open.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "IoT",
-      "Machine Learning/AI"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "GenomeX: Decoding the Blueprint of Life",
-    "org": "GlobalInnovationLeague",
-    "url": "https://genomex.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "AR/VR",
-      "Beginner Friendly",
-      "Education"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "org": "GlobalInnovationLeague",
-    "url": "https://neuro-quest.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Databases",
-      "Design"
-    ]
-  },
-  {
-    "kind": "hackathon",
-    "title": "Smart Infrastructure",
-    "org": "GlobalInnovationLeague",
-    "url": "https://smart-infrastructure.devpost.com",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": "2026-12-26T05:00:00+00:00",
-    "funding": null,
-    "prize_usd": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Low/No Code"
-    ]
-  },
-  {
-    "kind": "hackathon",
     "title": "AI for Humanity",
     "org": "GlobalInnovationLeague",
     "url": "https://ai-for-humanity.devpost.com",
@@ -487,6 +311,22 @@
       "Beginner Friendly",
       "Low/No Code",
       "Open Ended"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Zyrelyx Global AI Hackathon",
+    "org": "Zyrelyx",
+    "url": "https://zyrelyx-global-ai-hackathon.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2026-12-31T05:00:00+00:00",
+    "funding": "free",
+    "prize_usd": 15000,
+    "themes": [
+      "AI",
+      "Agents",
+      "SaaS"
     ]
   },
   {
@@ -1288,6 +1128,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "LNMHACKS CTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3496",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-22T00:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "Innovation AI",
     "org": "Butt Networks",
     "url": "https://innovation-ai.devpost.com",
@@ -1316,6 +1172,38 @@
       "CTF",
       "Security",
       "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Women in Data 2026",
+    "org": "women in data",
+    "url": "https://women-in-data-2026.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-23T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Education",
+      "Fintech",
+      "Machine Learning/AI"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "Learn AR with SPECS",
+    "org": "Devpost",
+    "url": "https://learn-specs.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-01-25T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": 2500,
+    "themes": [
+      "AR/VR",
+      "Design",
+      "Machine Learning/AI"
     ]
   },
   {
@@ -1473,6 +1361,21 @@
     "themes": [
       "High school",
       "Online"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "hack55",
+    "org": "hack55",
+    "url": "https://hack55.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-01T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Beginner Friendly",
+      "Social Good"
     ]
   },
   {
@@ -1810,6 +1713,22 @@
   },
   {
     "kind": "hackathon",
+    "title": "HackYCTF 2027",
+    "org": null,
+    "url": "https://ctftime.org/event/3563",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-02-20T01:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "CTF",
+      "Security",
+      "Jeopardy"
+    ]
+  },
+  {
+    "kind": "hackathon",
     "title": "LA CTF 2027",
     "org": null,
     "url": "https://ctftime.org/event/3515",
@@ -2046,6 +1965,20 @@
       "Beginner Friendly",
       "Open Ended",
       "Productivity"
+    ]
+  },
+  {
+    "kind": "hackathon",
+    "title": "VaultHacks",
+    "org": "Mahith Meruva",
+    "url": "https://vaulthacks.devpost.com",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": "2027-03-15T05:00:00+00:00",
+    "funding": null,
+    "prize_usd": null,
+    "themes": [
+      "Machine Learning/AI"
     ]
   },
   {
@@ -2433,22 +2366,6 @@
   {
     "kind": "job",
     "title": "Application Security Engineer",
-    "org": "Remote.com",
-    "url": "https://job-boards.greenhouse.io/remotecom/jobs/6293654003",
-    "mode": "online",
-    "location_country": "US",
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "AppSec",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Application Security Engineer",
     "org": "Bjak",
     "url": "https://remotive.com/remote/jobs/all-others/application-security-engineer-6063161",
     "mode": "online",
@@ -2460,6 +2377,22 @@
       "Security",
       "AppSec",
       "Fintech",
+      "Remote"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Application Security Engineer",
+    "org": "Remote.com",
+    "url": "https://job-boards.greenhouse.io/remotecom/jobs/6293654003",
+    "mode": "online",
+    "location_country": "US",
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "AppSec",
       "Remote"
     ]
   },
@@ -3307,6 +3240,22 @@
     "kind": "other",
     "title": "HackerOne bug bounty programs",
     "org": "HackerOne",
+    "url": "https://hackerone.com/hackers",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Security",
+      "Bug bounty",
+      "AppSec"
+    ]
+  },
+  {
+    "kind": "other",
+    "title": "HackerOne bug bounty programs",
+    "org": "HackerOne",
     "url": "https://hackerone.com/opportunities/all",
     "mode": "online",
     "location_country": null,
@@ -3318,22 +3267,6 @@
       "Bug bounty",
       "AppSec",
       "Remote"
-    ]
-  },
-  {
-    "kind": "other",
-    "title": "HackerOne bug bounty programs",
-    "org": "HackerOne",
-    "url": "https://hackerone.com/hackers",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Security",
-      "Bug bounty",
-      "AppSec"
     ]
   },
   {
@@ -3628,23 +3561,6 @@
     "kind": "job",
     "title": "Junior Ubuntu Software Engineer",
     "org": "Canonical",
-    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
-    "mode": "online",
-    "location_country": null,
-    "apply_deadline": null,
-    "funding": "free",
-    "prize_usd": null,
-    "themes": [
-      "Backend",
-      "Python",
-      "Linux",
-      "Remote"
-    ]
-  },
-  {
-    "kind": "job",
-    "title": "Junior Ubuntu Software Engineer",
-    "org": "Canonical",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/6707669",
     "mode": "online",
     "location_country": "GB",
@@ -3656,6 +3572,23 @@
       "Linux",
       "Python",
       "Junior"
+    ]
+  },
+  {
+    "kind": "job",
+    "title": "Junior Ubuntu Software Engineer",
+    "org": "Canonical",
+    "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+    "mode": "online",
+    "location_country": null,
+    "apply_deadline": null,
+    "funding": "free",
+    "prize_usd": null,
+    "themes": [
+      "Backend",
+      "Python",
+      "Linux",
+      "Remote"
     ]
   },
   {
